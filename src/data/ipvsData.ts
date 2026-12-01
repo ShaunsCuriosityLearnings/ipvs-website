@@ -627,7 +627,7 @@ export const ESTEEMED_EXHIBITORS: ExhibitorItem[] = [
     logo: "/Logo/Gipfel.jpg",
     image: "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=600&q=80",
     description: "ISO 9001-2015 certified manufacturer of high-precision mechanical seals, cartridge seals, and chemical process pumps for demanding industrial fluid handling applications.",
-    country: "India",    featured: true
+    country: "India", featured: true
   },
   {
     id: "ex-23",
@@ -865,8 +865,8 @@ export const ESTEEMED_EXHIBITORS: ExhibitorItem[] = [
   },
   {
     id: "ex-43",
-    name: "Vintec Valves | Delta Valves",
-    slug: "vintec-delta",
+    name: "Ventec Valves | Delta Valves",
+    slug: "ventec-delta",
     stall: "Stall L6",
     sector: "Industrial Valves, Flow Control & Instrumentation",
     booth: "Stall L6",
@@ -1917,7 +1917,8 @@ const RAW_BLOG_ARTICLES: BlogArticle[] = [
       }
     ],
     ctaType: "visitor"
-  }  ,
+  }
+  ,
   {
     id: "blog-10",
     slug: "andritz-technologies-pumps-ipvs-2026-exhibition",
