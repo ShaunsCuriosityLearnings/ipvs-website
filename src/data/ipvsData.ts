@@ -891,8 +891,8 @@ export const ESTEEMED_EXHIBITORS: ExhibitorItem[] = [
   },
   {
     id: "ex-47",
-    name: "Ashwini Metals",
-    slug: "ashwini",
+    name: "Ashwani Metals",
+    slug: "ashwani",
     stall: "Stall L29",
     sector: "Precision Engineering & Metal Components",
     booth: "Stall L29",
