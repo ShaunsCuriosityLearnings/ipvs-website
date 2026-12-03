@@ -2,6 +2,8 @@ import React, { useState, useEffect } from 'react';
 import { Send, CheckCircle2, Calendar, Ticket, Building2, ShieldCheck, MapPin, Mail, Phone, Globe, Loader2, Award, Clock, Share2, ExternalLink, User } from 'lucide-react';
 import { EVENT_DETAILS } from '../../data/ipvsData';
 import { submitLead, HEARD_ABOUT_OPTIONS, SPONSORSHIP_TIERS } from '../../services/leadService';
+import { EXHIBITOR_REGISTRATION_CLOSED, VISITOR_FORM_DISABLED } from '../../config/registrationFlags';
+import { ExhibitorClosedNotice, VisitorQrPassNotice } from './RegistrationNotices';
 
 interface InlineRegistrationFormProps {
   title?: string;
@@ -48,6 +50,12 @@ export const InlineRegistrationForm: React.FC<InlineRegistrationFormProps> = ({
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    if (
+      (category === 'exhibitor' && EXHIBITOR_REGISTRATION_CLOSED) ||
+      (category === 'visitor' && VISITOR_FORM_DISABLED)
+    ) {
+      return;
+    }
     if (!formData.firstName || !formData.lastName || !formData.email || !formData.mobile || !formData.company) return;
 
     setIsSubmitting(true);
@@ -353,6 +361,10 @@ export const InlineRegistrationForm: React.FC<InlineRegistrationFormProps> = ({
                 </button>
               </div>
             </div>
+          ) : isExhibitor && EXHIBITOR_REGISTRATION_CLOSED ? (
+            <ExhibitorClosedNotice />
+          ) : isVisitor && VISITOR_FORM_DISABLED ? (
+            <VisitorQrPassNotice />
           ) : (
             <form onSubmit={handleSubmit} className="space-y-3 sm:space-y-3.5">
 

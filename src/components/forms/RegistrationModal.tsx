@@ -20,6 +20,8 @@ import {
 import { EVENT_DETAILS } from '../../data/ipvsData';
 import { submitLead, HEARD_ABOUT_OPTIONS, SPONSORSHIP_TIERS } from '../../services/leadService';
 import { getStoredAttribution } from '../../utils/attribution';
+import { EXHIBITOR_REGISTRATION_CLOSED, VISITOR_FORM_DISABLED } from '../../config/registrationFlags';
+import { ExhibitorClosedNotice, VisitorQrPassNotice } from '../common/RegistrationNotices';
 
 interface RegistrationModalProps {
   isOpen: boolean;
@@ -62,6 +64,12 @@ export const RegistrationModal: React.FC<RegistrationModalProps> = ({
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    if (
+      (activeTab === 'exhibitor' && EXHIBITOR_REGISTRATION_CLOSED) ||
+      (activeTab === 'visitor' && VISITOR_FORM_DISABLED)
+    ) {
+      return;
+    }
     if (!formData.firstName || !formData.lastName || !formData.email || !formData.mobile) return;
 
     setIsSubmitting(true);
@@ -387,6 +395,14 @@ export const RegistrationModal: React.FC<RegistrationModalProps> = ({
               </p>
             </div>
 
+            {isExhibitor && EXHIBITOR_REGISTRATION_CLOSED ? (
+              <ExhibitorClosedNotice
+                compact
+                onContactClick={() => setActiveTab('contact')}
+              />
+            ) : isVisitor && VISITOR_FORM_DISABLED ? (
+              <VisitorQrPassNotice compact />
+            ) : (
             <form onSubmit={handleSubmit} className="space-y-3">
               
               {/* EXHIBITOR SPECIFIC: Required Stall Area (SQM) * */}
@@ -710,6 +726,7 @@ export const RegistrationModal: React.FC<RegistrationModalProps> = ({
               </div>
 
             </form>
+            )}
           </div>
         )}
 

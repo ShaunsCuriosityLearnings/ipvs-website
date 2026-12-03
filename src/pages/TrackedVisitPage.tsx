@@ -4,6 +4,8 @@ import { captureAttribution, getStoredAttribution, findExhibitorByQuery, Attribu
 import { ExhibitorItem, EVENT_DETAILS } from '../data/ipvsData';
 import { submitLead } from '../services/leadService';
 import { getMediaUrl } from '../utils/media';
+import { VISITOR_FORM_DISABLED } from '../config/registrationFlags';
+import { VisitorQrPassNotice } from '../components/common/RegistrationNotices';
 import { 
   Ticket, 
   Building2, 
@@ -73,6 +75,7 @@ export const TrackedVisitPage: React.FC<TrackedVisitPageProps> = ({ onOpenModal 
 
   const handleFormSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    if (VISITOR_FORM_DISABLED) return;
     if (!formData.firstName || !formData.lastName || !formData.email || !formData.mobile || !formData.company) return;
 
     setIsSubmitting(true);
@@ -375,6 +378,11 @@ export const TrackedVisitPage: React.FC<TrackedVisitPageProps> = ({ onOpenModal 
                 </div>
               )}
             </div>
+          ) : VISITOR_FORM_DISABLED ? (
+            <VisitorQrPassNotice
+              exhibitorName={exhibitor?.name}
+              exhibitorStall={cleanStall ? `Stall ${cleanStall}` : undefined}
+            />
           ) : (
             <form onSubmit={handleFormSubmit} className="space-y-3">
               

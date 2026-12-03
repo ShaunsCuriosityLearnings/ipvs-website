@@ -7,6 +7,8 @@ import { PastExhibitionGallery } from '../components/common/PastExhibitionGaller
 import { submitLead, HEARD_ABOUT_OPTIONS } from '../services/leadService';
 import { SEO } from '../components/common/SEO';
 import { getMediaUrl } from '../utils/media';
+import { EXHIBITOR_REGISTRATION_CLOSED } from '../config/registrationFlags';
+import { ExhibitorClosedNotice } from '../components/common/RegistrationNotices';
 import { 
   Building2, 
   Users, 
@@ -69,6 +71,7 @@ export const ExhibitorPage: React.FC<ExhibitorPageProps> = ({ onOpenModal }) => 
 
   const handleHeroSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    if (EXHIBITOR_REGISTRATION_CLOSED) return;
     if (!heroFormData.firstName || !heroFormData.lastName || !heroFormData.email || !heroFormData.mobile || !heroFormData.company) return;
 
     setIsSubmitting(true);
@@ -173,6 +176,8 @@ export const ExhibitorPage: React.FC<ExhibitorPageProps> = ({ onOpenModal }) => 
                   Book Another Stall
                 </button>
               </div>
+            ) : EXHIBITOR_REGISTRATION_CLOSED ? (
+              <ExhibitorClosedNotice compact />
             ) : (
               <form onSubmit={handleHeroSubmit} className="space-y-3">
                 
