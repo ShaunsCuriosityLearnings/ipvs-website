@@ -14,7 +14,7 @@ export const ScheduleSection: React.FC<ScheduleSectionProps> = ({ onOpenModal })
         time: "10:00 AM - 01:00 PM",
         date: "Between Nov / Dec 2027",
         title: "Next-Gen Smart Valves & Actuators in Ethanol & Chemical Refineries",
-        location: "Hall 1 Main Stage (Venue TBA)",
+        location: "Hall 1 Main Stage , HITEX Hyderabad",
         image: "https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=400&q=80",
         speakers: [
           "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&q=80",
@@ -25,7 +25,7 @@ export const ScheduleSection: React.FC<ScheduleSectionProps> = ({ onOpenModal })
         time: "02:00 PM - 05:00 PM",
         date: "Between Nov / Dec 2027",
         title: "Energy Efficient Industrial IoT Pumps for Water Treatment & Municipal Plants",
-        location: "Hall 2 Conference Arena (Venue TBA)",
+        location: "Hall 2 Conference Arena , HITEX Hyderabad",
         image: "https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=400&q=80",
         speakers: [
           "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=150&q=80"
@@ -38,7 +38,7 @@ export const ScheduleSection: React.FC<ScheduleSectionProps> = ({ onOpenModal })
         date: "Between Nov / Dec 2027",
         title: "Predictive Maintenance & Diagnostics: Zero Unscheduled Downtime in Fluid Handling",
 
-        location: "Hall 1 Tech Stage (Venue TBA)",
+        location: "Hall 1 Tech Stage , HITEX Hyderabad",
         image: "https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&w=400&q=80",
         speakers: [
           "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&q=80",
@@ -49,7 +49,7 @@ export const ScheduleSection: React.FC<ScheduleSectionProps> = ({ onOpenModal })
         time: "02:30 PM - 05:30 PM",
         date: "Between Nov / Dec 2027",
         title: "Pharma Grade Sanitary Flow Control & High-Pressure Biofuel Applications",
-        location: "Hall 3 Summit Lounge (Venue TBA)",
+        location: "Hall 3 Summit Lounge , HITEX Hyderabad",
         image: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=400&q=80",
         speakers: [
           "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&q=80"
@@ -61,7 +61,7 @@ export const ScheduleSection: React.FC<ScheduleSectionProps> = ({ onOpenModal })
         time: "11:00 AM - 04:00 PM",
         date: "Between Nov / Dec 2027",
         title: "B2B Buyer-Seller Matchmaking & Global Trade Delegation Networking",
-        location: "VIP Business Lounge (Venue TBA)",
+        location: "VIP Business Lounge , HITEX Hyderabad",
         image: "https://images.unsplash.com/photo-1515187029135-18ee286d815b?auto=format&fit=crop&w=400&q=80",
         speakers: [
           "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&q=80"

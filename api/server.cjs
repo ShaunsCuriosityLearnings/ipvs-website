@@ -101,7 +101,7 @@ async function sendLeadEmail(payload) {
         <tr>
           <td style="background: #0D327B; padding: 24px; text-align: center; color: #ffffff;">
             <h1 style="margin: 0; font-size: 22px; font-weight: 800; letter-spacing: 0.5px;">IPVS 2027 OFFICIAL LEAD</h1>
-            <p style="margin: 6px 0 0 0; font-size: 13px; opacity: 0.85;">Industrial Pumps, Valves & Systems Exhibition | Between Nov / Dec 2027</p>
+            <p style="margin: 6px 0 0 0; font-size: 13px; opacity: 0.85;">Industrial Pumps, Valves & Systems Exhibition | HITEX Hyderabad</p>
           </td>
         </tr>
         <tr>
@@ -228,7 +228,7 @@ async function sendUserConfirmationEmail(payload) {
   let contentHtml = '';
 
   if (isVisitor) {
-    subject = `Registration Confirmed: Your Trade Visitor Pass for IPVS 2027 | Between Nov / Dec 2027`;
+    subject = `Registration Confirmed: Your Trade Visitor Pass for IPVS 2027 | HITEX Hyderabad`;
     contentHtml = `
       <p style="font-size: 16px; margin: 0 0 16px 0; color: #0f172a;">Dear <strong>${firstName}</strong>,</p>
       <p style="font-size: 14px; line-height: 1.6; margin: 0 0 20px 0; color: #334155;">
@@ -252,8 +252,8 @@ async function sendUserConfirmationEmail(payload) {
         <tr style="border-bottom: 1px solid #e2e8f0;">
           <td style="color: #64748b; font-weight: bold;">Venue:</td>
           <td style="color: #0f172a;">
-            <strong>Venue To Be Announced</strong><br>
-            2027 City &amp; Exhibition Centre Launching Soon
+            <strong>HITEX Exhibition Center</strong><br>
+            Izzat Nagar, Kothaguda, Hyderabad, Telangana – 500084, India
           </td>
         </tr>
       </table>
@@ -263,7 +263,7 @@ async function sendUserConfirmationEmail(payload) {
         <ul style="margin: 0; padding-left: 18px; color: #334155; font-size: 13px; line-height: 1.6;">
           <li>Your official digital registration has been logged for <strong>${company ? company : 'Delegate'}</strong>.</li>
           <li>Closer to the event, you will receive your digital entry barcode and pass.</li>
-          <li><strong>On-Site Fast Track:</strong> Simply present this confirmation email along with your <strong>Business / Corporate ID Card</strong> at the <em>Pre-Registered Visitor Counter</em> at the venue to collect your official Badge & Lanyard.</li>
+          <li><strong>On-Site Fast Track:</strong> Simply present this confirmation email along with your <strong>Business / Corporate ID Card</strong> at the <em>Pre-Registered Visitor Counter</em> at HITEX to collect your official Badge & Lanyard.</li>
         </ul>
       </div>
 
@@ -287,7 +287,7 @@ async function sendUserConfirmationEmail(payload) {
       </div>
     `;
   } else if (isExhibitor) {
-    subject = `Thank You for Your Interest in Exhibiting at IPVS 2027 | Between Nov / Dec 2027`;
+    subject = `Thank You for Your Interest in Exhibiting at IPVS 2027 | HITEX Hyderabad`;
     contentHtml = `
       <p style="font-size: 16px; margin: 0 0 16px 0; color: #0f172a;">Dear <strong>${firstName}</strong>,</p>
       <p style="font-size: 14px; line-height: 1.6; margin: 0 0 20px 0; color: #334155;">
@@ -307,8 +307,8 @@ async function sendUserConfirmationEmail(payload) {
         <tr style="border-bottom: 1px solid #e2e8f0;">
           <td style="color: #64748b; font-weight: bold;">Venue:</td>
           <td style="color: #0f172a;">
-            <strong>Venue To Be Announced</strong><br>
-            2027 City &amp; Exhibition Centre Launching Soon
+            <strong>HITEX Exhibition Center</strong><br>
+            Izzat Nagar, Kothaguda, Hyderabad, Telangana – 500084, India
           </td>
         </tr>
         <tr style="border-bottom: 1px solid #e2e8f0;">
@@ -336,7 +336,7 @@ async function sendUserConfirmationEmail(payload) {
       <div style="background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 8px; padding: 16px; margin-bottom: 24px;">
         <h4 style="margin: 0 0 8px 0; color: #1E65FF; font-size: 14px;">Next Steps:</h4>
         <p style="margin: 0 0 8px 0; font-size: 13px; color: #1e3a8a; line-height: 1.5;">
-          Please let us know if you would like further information on specific packages or if you would like to discuss your exhibit plans. Our Senior Exhibition Account Manager will contact you shortly with the latest <strong>2027 Floor Plan Layout</strong> and commercial stall packages. We would be happy to arrange a call to go over any questions you may have.
+          Please let us know if you would like further information on specific packages or if you would like to discuss your exhibit plans. Our Senior Exhibition Account Manager will contact you shortly with the latest <strong>HITEX Floor Plan Layout</strong> and commercial stall packages. We would be happy to arrange a call to go over any questions you may have.
         </p>
         <p style="margin: 0; font-size: 12px; color: #1e40af;">
           Direct Contact: Call <strong>+91 22 2410 2801</strong> or Email <strong>info@orbitexhibitions.com</strong>.
@@ -344,7 +344,7 @@ async function sendUserConfirmationEmail(payload) {
       </div>
     `;
   } else if (isSponsorship) {
-    subject = `Thank You for Your Sponsorship Inquiry — IPVS 2027 | Between Nov / Dec 2027`;
+    subject = `Thank You for Your Sponsorship Inquiry — IPVS 2027 | HITEX Hyderabad`;
     contentHtml = `
       <p style="font-size: 16px; margin: 0 0 16px 0; color: #0f172a;">Dear <strong>${firstName}</strong>,</p>
       <p style="font-size: 14px; line-height: 1.6; margin: 0 0 20px 0; color: #334155;">
@@ -353,7 +353,7 @@ async function sendUserConfirmationEmail(payload) {
       <div style="background: #f8fafc; border-left: 4px solid #7C3AED; padding: 14px 18px; border-radius: 6px; margin-bottom: 20px;">
         <h4 style="margin: 0 0 6px 0; color: #7C3AED; font-size: 14px;">Event Details</h4>
         <p style="margin: 0; font-size: 13px; color: #334155;">
-          Dates: Between Nov / Dec 2027 | Venue To Be Announced<br>
+          Dates: Between Nov / Dec 2027 | HITEX Exhibition Center, Hyderabad<br>
           Our Director of Strategic Partnerships will review your inquiry and share the comprehensive IPVS 2027 Sponsorship & Branding Deliverables Deck shortly.
         </p>
       </div>
@@ -382,7 +382,7 @@ async function sendUserConfirmationEmail(payload) {
             <div style="font-size: 11px; font-weight: bold; letter-spacing: 2px; text-transform: uppercase; color: #67e8f9; margin-bottom: 6px;">Official Confirmation</div>
             <h1 style="margin: 0; font-size: 24px; font-weight: 800; letter-spacing: 0.5px; color: #ffffff;">IPVS 2027</h1>
             <p style="margin: 6px 0 0 0; font-size: 13px; opacity: 0.9; color: #e2e8f0;">Industrial Pumps, Valves & Systems Exhibition</p>
-            <p style="margin: 4px 0 0 0; font-size: 11px; color: #cbd5e1;">Between Nov / Dec 2027 | Venue To Be Announced</p>
+            <p style="margin: 4px 0 0 0; font-size: 11px; color: #cbd5e1;">Between Nov / Dec 2027 | HITEX Exhibition Center, Hyderabad</p>
           </td>
         </tr>
         <tr>

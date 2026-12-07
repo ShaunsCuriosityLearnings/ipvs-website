@@ -16,7 +16,7 @@ export const CountdownBanner: React.FC<CountdownBannerProps> = ({ onOpenModal })
             <div className="lg:col-span-7 space-y-4 text-left">
               <span className="inline-flex items-center space-x-2 text-xs font-bold uppercase tracking-widest text-[#00D2FF]">
                 <Sparkles className="w-4 h-4" />
-                <span>Next Edition • 2027</span>
+                <span>Next Edition • HITEX Hyderabad</span>
               </span>
               <h3 className="text-3xl sm:text-4xl font-extrabold text-white leading-tight font-heading">
                 IPVS 2027 — Between Nov / Dec 2027
@@ -52,7 +52,7 @@ export const CountdownBanner: React.FC<CountdownBannerProps> = ({ onOpenModal })
                   Between Nov / Dec 2027
                 </p>
                 <p className="text-xs text-slate-200">
-                  Venue To Be Announced Shortly
+                  HITEX Exhibition Centre, Hyderabad, India
                 </p>
               </div>
             </div>

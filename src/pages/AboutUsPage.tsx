@@ -43,7 +43,7 @@ export const AboutUsPage: React.FC<AboutUsPageProps> = ({ onOpenModal }) => {
             </span>
             <span className="flex items-center bg-slate-900 px-3.5 py-1.5 rounded-xl border border-slate-800">
               <MapPin className="w-3.5 h-3.5 text-rose-400 mr-2" />
-              {EVENT_DETAILS.venue}
+              {EVENT_DETAILS.venue}, Hyderabad
             </span>
             <span className="flex items-center bg-slate-900 px-3.5 py-1.5 rounded-xl border border-slate-800">
               <Building2 className="w-3.5 h-3.5 text-emerald-400 mr-2" />

@@ -61,33 +61,33 @@ export const GalleryAndVenueSection: React.FC<GalleryAndVenueSectionProps> = ({ 
                 Get Direction To The Event Venue
               </h3>
               <p className="text-xs text-slate-600">
-                IPVS 2027 will take place between Nov / Dec 2027. Official exhibition venue and hall details will be announced soon.
+                HITEX Exhibition Center, Izzat Nagar, Hyderabad – 500 084, Telangana, India. Easily accessible from Rajiv Gandhi International Airport & Hyderabad Metro.
               </p>
 
               {/* Map Placeholder Graphic */}
               <div className="relative rounded-2xl overflow-hidden border border-slate-300 h-44 bg-slate-200 flex items-center justify-center">
                 <img 
                   src="https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&w=800&q=80" 
-                  alt="Exhibition Venue Preview" 
+                  alt="Hyderabad Map Preview" 
                   className="w-full h-full object-cover opacity-80"
                 />
                 <div className="absolute inset-0 bg-[#0A192F]/40 flex items-center justify-center">
                   <div className="p-3 bg-white rounded-2xl shadow-xl flex items-center space-x-2 text-xs font-bold text-[#1E65FF]">
                     <MapPin className="w-5 h-5 text-rose-500 fill-current" />
-                    <span>Venue To Be Announced • Nov / Dec 2027</span>
+                    <span>HITEX Center, Hyderabad</span>
                   </div>
                 </div>
               </div>
             </div>
 
             <a 
-              href="/contact-us" 
+              href="https://maps.google.com/?q=HITEX+Exhibition+Center+Hyderabad"
               target="_blank" 
               rel="noopener noreferrer"
               className="w-full py-3.5 rounded-xl bg-[#1E65FF] text-white font-bold text-xs hover:bg-[#0D47A1] transition-colors flex items-center justify-center shadow-md"
             >
               <Navigation className="w-4 h-4 mr-2" />
-              Contact Event Desk
+              Open Google Maps
             </a>
           </div>
 

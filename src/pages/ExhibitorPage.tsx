@@ -523,7 +523,7 @@ export const ExhibitorPage: React.FC<ExhibitorPageProps> = ({ onOpenModal }) => 
                       <span>Flagship B2B Platform</span>
                     </span>
                     <span className="px-2.5 py-1 rounded-full bg-blue-600 text-white text-[10px] font-bold">
-                      Venue To Be Announced
+                      HITEX Hyderabad
                     </span>
                   </div>
 
@@ -1294,7 +1294,7 @@ export const ExhibitorPage: React.FC<ExhibitorPageProps> = ({ onOpenModal }) => 
             <div className="p-4 bg-slate-950 border-b border-slate-800 flex items-center justify-between text-white">
               <h3 className="text-sm font-bold flex items-center">
                 <MapPin className="w-4 h-4 text-[#00D2FF] mr-2" />
-                IPVS 2027 Floor Plan Layout
+                IPVS 2027 HITEX Floor Plan Layout
               </h3>
               <button 
                 onClick={() => setShowFloorPlanModal(false)}

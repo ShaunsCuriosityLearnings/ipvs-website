@@ -70,7 +70,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenModal }) => {
               </div>
               <div className="flex items-center space-x-2">
                 <CheckCircle2 className="w-4 h-4 text-[#38BDF8]" />
-                <span>Venue To Be Announced</span>
+                <span>HITEX Exhibition Center, Hyderabad</span>
               </div>
               <div className="flex items-center space-x-2">
                 <CheckCircle2 className="w-4 h-4 text-[#38BDF8]" />
@@ -122,7 +122,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenModal }) => {
                 <div className="text-left pr-2">
                   <span className="block text-[10px] font-extrabold uppercase tracking-widest text-[#0e89d0]">Official Exhibition</span>
                   <h4 className="text-sm font-black text-slate-900 font-heading leading-tight">IPVS 2027</h4>
-                  <p className="text-[11px] text-slate-500 font-medium">Between Nov / Dec 2027 • Venue TBA</p>
+                  <p className="text-[11px] text-slate-500 font-medium">HITEX Hyderabad • Between Nov / Dec 2027</p>
                 </div>
               </div>
             </div>

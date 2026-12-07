@@ -155,7 +155,7 @@ export const TrackedVisitPage: React.FC<TrackedVisitPageProps> = ({ onOpenModal 
                   <span className="text-slate-600 hidden sm:inline">•</span>
                   <span className="items-center space-x-1.5 hidden sm:flex">
                     <MapPin className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-cyan-400 shrink-0" />
-                    <span>Venue TBA</span>
+                    <span>HITEX Hyderabad</span>
                   </span>
                 </div>
               </div>
@@ -196,7 +196,7 @@ export const TrackedVisitPage: React.FC<TrackedVisitPageProps> = ({ onOpenModal 
                 </div>
 
                 <div className="text-[10px] sm:text-xs md:text-sm text-slate-300 font-medium hidden sm:block">
-                  <span>Hall 1 & 2 • Venue TBA</span>
+                  <span>Hall 1 & 2 • HITEX Centre</span>
                 </div>
               </div>
 
@@ -235,7 +235,7 @@ export const TrackedVisitPage: React.FC<TrackedVisitPageProps> = ({ onOpenModal 
                   Between Nov / Dec 2027
                 </div>
                 <span className="text-xs text-slate-300 hidden sm:block">
-                  Venue To Be Announced
+                  HITEX Hyderabad
                 </span>
               </div>
             </div>
@@ -323,7 +323,7 @@ export const TrackedVisitPage: React.FC<TrackedVisitPageProps> = ({ onOpenModal 
           </div>
           <div className="bg-white p-2 sm:p-4 rounded-xl border border-slate-200/80 shadow-xs text-center">
             <span className="text-sm sm:text-2xl font-extrabold text-slate-900 font-heading block">3 Halls</span>
-            <span className="text-[9px] sm:text-xs font-semibold text-slate-600 block leading-tight">Venue TBA</span>
+            <span className="text-[9px] sm:text-xs font-semibold text-slate-600 block leading-tight">HITEX</span>
           </div>
           <div className="bg-white p-2 sm:p-4 rounded-xl border border-slate-200/80 shadow-xs text-center">
             <span className="text-sm sm:text-2xl font-extrabold text-emerald-600 font-heading block">Free</span>

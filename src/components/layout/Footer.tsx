@@ -60,7 +60,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenModal }) => {
               </div>
             </div>
             <p className="text-slate-400 leading-relaxed pr-4">
-              India's Premier Industrial Pumps, Valves & Process Systems Exhibition (Between Nov / Dec 2027 • Venue To Be Announced). Focused on Ethanol, Pharma & Water Sectors. Organized by Orbit Exhibitions Pvt. Ltd.
+              India's Premier Industrial Pumps, Valves & Process Systems Exhibition at HITEX Exhibition Center, Hyderabad (Between Nov / Dec 2027). Focused on Ethanol, Pharma & Water Sectors. Organized by Orbit Exhibitions Pvt. Ltd.
             </p>
             <div className="flex items-center space-x-4 pt-2 text-slate-400">
               <a href="#" className="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center hover:bg-[#1E65FF] hover:text-white transition-colors">FB</a>

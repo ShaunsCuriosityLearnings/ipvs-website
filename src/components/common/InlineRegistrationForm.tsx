@@ -274,12 +274,14 @@ export const InlineRegistrationForm: React.FC<InlineRegistrationFormProps> = ({
                     </span>
                   </div>
                   <div className="pt-1 flex items-center justify-between">
-                    <span className="text-slate-500 font-medium">Event Desk:</span>
+                    <span className="text-slate-500 font-medium">Location Map:</span>
                     <a 
-                      href="/contact-us"
+                      href="https://maps.google.com/?q=HITEX+Exhibition+Center+Hyderabad" 
+                      target="_blank" 
+                      rel="noopener noreferrer"
                       className="inline-flex items-center gap-1 text-xs font-bold text-[#1E65FF] hover:underline"
                     >
-                      <MapPin className="w-3.5 h-3.5" /> Contact Orbit Exhibitions <ExternalLink className="w-3 h-3" />
+                      <MapPin className="w-3.5 h-3.5" /> View on Google Maps <ExternalLink className="w-3 h-3" />
                     </a>
                   </div>
                 </div>

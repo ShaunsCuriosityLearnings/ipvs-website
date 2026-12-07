@@ -10,7 +10,7 @@ export const MarqueeTicker: React.FC = () => {
     "WATER & WASTEWATER",
     "CHEMICAL PROCESSING",
     "INDUSTRY 4.0 & IIOT",
-    "VENUE TO BE ANNOUNCED",
+    "HITEX HYDERABAD",
     "BETWEEN NOV / DEC 2027",
     "ORBIT EXHIBITIONS"
   ];

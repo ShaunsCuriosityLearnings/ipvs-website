@@ -59,7 +59,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenModal }) => {
             </span>
             <span className="flex items-center text-slate-200">
               <MapPin className="w-3.5 h-3.5 mr-1.5 text-blue-400" />
-              {EVENT_DETAILS.venue}
+              {EVENT_DETAILS.venue}, Hyderabad
             </span>
             <span className="text-emerald-400 font-medium flex items-center">
               <CheckCircle2 className="w-3.5 h-3.5 mr-1" />

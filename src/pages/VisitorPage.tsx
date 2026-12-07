@@ -571,7 +571,7 @@ export const VisitorPage: React.FC<VisitorPageProps> = ({ onOpenModal }) => {
                 Visitor Planning & Logistics Guide
               </h2>
               <p className="text-xs sm:text-sm text-slate-600">
-                Plan your visit for IPVS 2027 — Between Nov / Dec 2027 (Venue To Be Announced).
+                Plan your travel to HITEX Exhibition Center, Hyderabad — Between Nov / Dec 2027.
               </p>
             </div>
 
@@ -600,8 +600,8 @@ export const VisitorPage: React.FC<VisitorPageProps> = ({ onOpenModal }) => {
                 <MapPin className="w-4 h-4" />
                 <span>Venue Address</span>
               </div>
-              <p className="font-extrabold text-slate-900 text-sm">Venue To Be Announced</p>
-              <p className="text-slate-500">Between Nov / Dec 2027 • India</p>
+              <p className="font-extrabold text-slate-900 text-sm">HITEX Exhibition Center</p>
+              <p className="text-slate-500">Izzat Nagar, Hyderabad – 500 084, Telangana, India</p>
             </div>
 
             <div className="p-4 rounded-xl bg-[#F4F7FE] border-0 space-y-1.5">

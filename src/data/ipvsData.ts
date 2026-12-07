@@ -43,8 +43,8 @@ export const EVENT_DETAILS = {
   dates: "Between Nov / Dec 2027",
   startDateISO: "2027-11-15T10:00:00+05:30",
   timings: "10:00 AM - 6:00 PM IST",
-  venue: "Venue To Be Announced",
-  location: "2027 Venue & City Launching Soon",
+  venue: "HITEX Exhibition Center",
+  location: "Izzat Nagar, Hyderabad – 500 084, Telangana, India",
   stats: [
     { label: "Expected Visitors", value: "10,000+ visitors", change: "+25% YoY" },
     { label: "Leading Exhibitors", value: "100+ Exhibitors", change: "Global & Domestic" },
@@ -266,7 +266,7 @@ export const FAQS: FAQItem[] = [
   {
     id: "faq-1",
     question: "What are the exact dates and location of IPVS 2026?",
-    answer: "IPVS 2027 will take place between Nov / Dec 2027 (venue to be announced soon). Timings are 10:00 AM to 6:00 PM daily.",
+    answer: "IPVS 2027 will take place between Nov / Dec 2027 at the HITEX Exhibition Center, Izzat Nagar, Hyderabad – 500 084, Telangana, India. Timings are 10:00 AM to 6:00 PM daily.",
     category: "Venue & Timings"
   },
   {

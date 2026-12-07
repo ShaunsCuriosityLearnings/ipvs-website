@@ -178,7 +178,7 @@ export const ContactUsPage: React.FC<ContactUsPageProps> = ({ onOpenModal }) => 
                       Venue Location
                     </h4>
                     <p className="text-[11px] text-slate-500 font-medium">
-                      Venue To Be Announced (Nov / Dec 2027)
+                      HITEX Exhibition Centre, Hyderabad
                     </p>
                   </div>
                 </div>
@@ -363,24 +363,26 @@ export const ContactUsPage: React.FC<ContactUsPageProps> = ({ onOpenModal }) => 
               {/* Location Heading & Description */}
               <div className="space-y-2">
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 font-heading">
-                  Exhibition Schedule &amp; Venue
+                  Venue Location
                 </h3>
                 <p className="text-xs sm:text-sm text-slate-500 leading-relaxed">
-                  IPVS 2027 will be held <strong>Between Nov / Dec 2027</strong>. The official exhibition centre and city will be announced soon. Reach our Mumbai headquarters for all inquiries.
+                  HITEX Exhibition Centre, Trade Fair Office Building, Izzat Nagar, Hyderabad, Telangana 500084. Situated near HITEC City with world-class logistics and connectivity.
                 </p>
               </div>
 
-              {/* Venue TBA & Mumbai HQ Card */}
-              <div className="rounded-3xl overflow-hidden border border-slate-200 shadow-xl bg-gradient-to-br from-[#0A192F] to-[#111183] text-white p-8 flex flex-col justify-center space-y-4 h-72 sm:h-80">
-                <span className="inline-block w-fit px-3.5 py-1 rounded-full bg-white/15 text-cyan-300 text-xs font-bold uppercase tracking-wider">
-                  IPVS 2027 • Venue TBA
-                </span>
-                <h4 className="text-2xl font-extrabold font-heading">
-                  Between Nov / Dec 2027
-                </h4>
-                <p className="text-sm text-slate-200 leading-relaxed">
-                  Our next edition venue is currently being finalized. For stall bookings, sponsorships, and visitor queries, contact Orbit Exhibitions Pvt. Ltd. (Mumbai HQ).
-                </p>
+              {/* Interactive Google Map Card */}
+              <div className="rounded-3xl overflow-hidden border border-slate-200 shadow-xl bg-white relative h-72 sm:h-80">
+                <iframe
+                  title="HITEX Exhibition Centre Hyderabad Location Map"
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3805.3262846429294!2d78.37126237588825!3d17.472718999999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb93b952f50ec5%3A0xc3f3458bfb106297!2sHITEX%20Exhibition%20Centre!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+                  width="100%"
+                  height="100%"
+                  style={{ border: 0 }}
+                  allowFullScreen={false}
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                  className="w-full h-full"
+                ></iframe>
               </div>
 
               {/* Social Media Section with Round Icons */}

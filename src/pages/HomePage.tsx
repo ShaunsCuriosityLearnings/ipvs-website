@@ -21,7 +21,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onOpenModal, onNavigateToSec
     <div className="animate-in fade-in duration-300 bg-[#F4F7FE]">
       <SEO 
         title="IPVS 2027 | India's Premier Industrial Pumps, Valves & Process Systems Exhibition"
-        description="Connect with 100+ global exhibitors and 10,000+ trade buyers across Ethanol, Pharma, Water Treatment, and Heavy Process industries (Between Nov / Dec 2027 • Venue TBA)."
+        description="Connect with 100+ global exhibitors and 10,000+ trade buyers across Ethanol, Pharma, Water Treatment, and Heavy Process industries at HITEX Hyderabad (Between Nov / Dec 2027)."
         canonical="https://ipvs.in/"
       />
       
