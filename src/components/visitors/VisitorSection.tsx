@@ -74,7 +74,7 @@ export const VisitorSection: React.FC<VisitorSectionProps> = ({ onOpenModal }) =
         {/* Target Visitor Industry Sector Cards */}
         <div className="mb-16">
           <h3 className="text-xl font-bold text-white mb-6 font-heading text-center">
-            Who Should Visit IPVS 2026?
+            Who Should Visit IPVS 2027?
           </h3>
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
@@ -100,7 +100,7 @@ export const VisitorSection: React.FC<VisitorSectionProps> = ({ onOpenModal }) =
               Pre-Register Today for Instant Badge Delivery
             </h3>
             <p className="text-xs text-slate-300 mt-1">
-              Skip registration queues at HITEX Hyderabad by completing your free online pass registration now.
+              Skip registration queues at IPVS 2027 by completing your free online pass registration now.
             </p>
           </div>
           <button

@@ -45,7 +45,7 @@ export const EventFeatures: React.FC<EventFeaturesProps> = ({ onOpenModal }) => 
             Unifying For A Better World
           </h2>
           <p className="text-sm sm:text-base text-slate-600 max-w-2xl mx-auto">
-            Discover why IPVS 2026 is the most essential gathering for industrial fluid handling and process engineering professionals in India.
+            Discover why IPVS 2027 is the most essential gathering for industrial fluid handling and process engineering professionals in India.
           </p>
         </div>
 

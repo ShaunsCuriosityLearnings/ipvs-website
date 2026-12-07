@@ -3,15 +3,15 @@ import { ShieldCheck } from 'lucide-react';
 
 export const MarqueeTicker: React.FC = () => {
   const tickerItems = [
-    "IPVS 2026 EXPO",
+    "IPVS 2027 EXPO",
     "INDUSTRIAL PUMPS & VALVES",
     "SMART AUTOMATION",
     "ETHANOL & BIOFUELS",
     "WATER & WASTEWATER",
     "CHEMICAL PROCESSING",
     "INDUSTRY 4.0 & IIOT",
-    "HITEX HYDERABAD",
-    "DECEMBER 03-04, 2026",
+    "VENUE TO BE ANNOUNCED",
+    "BETWEEN NOV / DEC 2027",
     "ORBIT EXHIBITIONS"
   ];
 

@@ -22,7 +22,7 @@ export interface LeadPayload {
 export async function processLeadEmail(payload: LeadPayload): Promise<{ success: boolean; message: string; previewUrl?: string | false }> {
   const {
     formType,
-    source = 'IPVS 2026 Website',
+    source = 'IPVS 2027 Website',
     firstName,
     lastName,
     company = 'N/A',
@@ -45,27 +45,27 @@ export async function processLeadEmail(payload: LeadPayload): Promise<{ success:
   const smtpSecure = process.env.SMTP_SECURE !== 'false';
   const smtpUser = process.env.SMTP_USER || 'info@orbitexhibitions.com';
   const smtpPass = process.env.SMTP_PASS || 'jtmacomtlpxareuj';
-  const smtpFrom = process.env.SMTP_FROM || `"IPVS 2026 Portal" <${smtpUser}>`;
+  const smtpFrom = process.env.SMTP_FROM || `"IPVS 2027 Portal" <${smtpUser}>`;
 
   // Determine subject line based on lead category
-  let subject = `[IPVS 2026 Lead] Submission from ${firstName} ${lastName}`;
+  let subject = `[IPVS 2027 Lead] Submission from ${firstName} ${lastName}`;
   let categoryBadge = 'General Lead';
   let badgeColor = '#1E65FF';
 
   if (formType === 'exhibitor') {
-    subject = `[IPVS 2026 Exhibitor Lead] ${company} - ${stallSize} Stall Request`;
+    subject = `[IPVS 2027 Exhibitor Lead] ${company} - ${stallSize} Stall Request`;
     categoryBadge = `Exhibitor Stall (${stallSize})`;
     badgeColor = '#0D47A1';
   } else if (formType === 'visitor') {
-    subject = `[IPVS 2026 Visitor Lead] ${firstName} ${lastName} - ${company}`;
+    subject = `[IPVS 2027 Visitor Lead] ${firstName} ${lastName} - ${company}`;
     categoryBadge = 'Free Trade Visitor Pass';
     badgeColor = '#059669';
   } else if (formType === 'sponsorship') {
-    subject = `[IPVS 2026 Sponsorship Lead] ${company} - ${sponsorshipTier !== 'N/A' ? sponsorshipTier : 'Sponsorship Inquiry'}`;
+    subject = `[IPVS 2027 Sponsorship Lead] ${company} - ${sponsorshipTier !== 'N/A' ? sponsorshipTier : 'Sponsorship Inquiry'}`;
     categoryBadge = `Sponsorship (${sponsorshipTier !== 'N/A' ? sponsorshipTier : 'Corporate Sponsor'})`;
     badgeColor = '#7C3AED';
   } else if (formType === 'contact') {
-    subject = `[IPVS 2026 Contact Inquiry] Message from ${firstName} ${lastName}`;
+    subject = `[IPVS 2027 Contact Inquiry] Message from ${firstName} ${lastName}`;
     categoryBadge = 'Event Desk Message';
     badgeColor = '#D97706';
   }
@@ -101,7 +101,7 @@ export async function processLeadEmail(payload: LeadPayload): Promise<{ success:
         <div class="header">
           <div class="badge">${categoryBadge}</div>
           <h1 class="title">New Lead Received</h1>
-          <p class="subtitle">IPVS 2026 Exhibition & Conference • HITEX Hyderabad</p>
+          <p class="subtitle">IPVS 2027 Exhibition & Conference • Between Nov / Dec 2027</p>
         </div>
         
         <div class="content">
@@ -192,7 +192,7 @@ export async function processLeadEmail(payload: LeadPayload): Promise<{ success:
         </div>
 
         <div class="footer">
-          This email was dispatched automatically from the IPVS 2026 Exhibition Portal.<br>
+          This email was dispatched automatically from the IPVS 2027 Exhibition Portal.<br>
           Recipient: <strong>${targetEmail}</strong> • Organized by Orbit Exhibitions Pvt. Ltd.
         </div>
       </div>
@@ -202,7 +202,7 @@ export async function processLeadEmail(payload: LeadPayload): Promise<{ success:
 
   // Plain text fallback
   const textBody = `
-IPVS 2026 - NEW LEAD SUBMISSION
+IPVS 2027 - NEW LEAD SUBMISSION
 ----------------------------------------
 Category: ${categoryBadge}
 Name: ${firstName} ${lastName}
@@ -298,11 +298,11 @@ export async function sendUserConfirmationEmail(payload: LeadPayload): Promise<{
   let contentHtml = '';
 
   if (isVisitor) {
-    subject = `Registration Confirmed: Your Trade Visitor Pass for IPVS 2026 | HITEX Hyderabad`;
+    subject = `Registration Confirmed: Your Trade Visitor Pass for IPVS 2027 | Between Nov / Dec 2027`;
     contentHtml = `
       <p style="font-size: 16px; margin: 0 0 16px 0; color: #0f172a;">Dear <strong>${firstName}</strong>,</p>
       <p style="font-size: 14px; line-height: 1.6; margin: 0 0 20px 0; color: #334155;">
-        Thank you for pre-registering for <strong>IPVS 2026 (Industrial Pumps, Valves & Process Systems Exhibition)</strong>! We are excited to have you join us at India's premier B2B industrial technology gathering.
+        Thank you for pre-registering for <strong>IPVS 2027 (Industrial Pumps, Valves & Process Systems Exhibition)</strong>! We are excited to have you join us at India's premier B2B industrial technology gathering.
       </p>
 
       <table width="100%" cellpadding="12" cellspacing="0" style="background: #f8fafc; border-radius: 8px; border: 1px solid #e2e8f0; margin-bottom: 24px; font-size: 14px; border-collapse: collapse;">
@@ -313,7 +313,7 @@ export async function sendUserConfirmationEmail(payload: LeadPayload): Promise<{
         </tr>
         <tr style="border-bottom: 1px solid #e2e8f0;">
           <td width="30%" style="color: #64748b; font-weight: bold;">Dates:</td>
-          <td style="color: #0f172a; font-weight: bold;">December 03 – 04, 2026 (Thursday & Friday)</td>
+          <td style="color: #0f172a; font-weight: bold;">Between Nov / Dec 2027</td>
         </tr>
         <tr style="border-bottom: 1px solid #e2e8f0;">
           <td style="color: #64748b; font-weight: bold;">Timings:</td>
@@ -322,13 +322,9 @@ export async function sendUserConfirmationEmail(payload: LeadPayload): Promise<{
         <tr style="border-bottom: 1px solid #e2e8f0;">
           <td style="color: #64748b; font-weight: bold;">Venue:</td>
           <td style="color: #0f172a;">
-            <strong>HITEX Exhibition Center</strong><br>
-            Izzat Nagar, Kothaguda, Hyderabad, Telangana – 500084, India
+            <strong>Venue To Be Announced</strong><br>
+            2027 City &amp; Exhibition Centre Launching Soon
           </td>
-        </tr>
-        <tr>
-          <td style="color: #64748b; font-weight: bold;">Location Map:</td>
-          <td><a href="https://maps.google.com/?q=HITEX+Exhibition+Center+Hyderabad" target="_blank" style="color: #1E65FF; text-decoration: underline; font-weight: bold;">View on Google Maps &rarr;</a></td>
         </tr>
       </table>
 
@@ -337,7 +333,7 @@ export async function sendUserConfirmationEmail(payload: LeadPayload): Promise<{
         <ul style="margin: 0; padding-left: 18px; color: #334155; font-size: 13px; line-height: 1.6;">
           <li>Your official digital registration has been logged for <strong>${company ? company : 'Delegate'}</strong>.</li>
           <li>Closer to the event, you will receive your digital entry barcode and pass.</li>
-          <li><strong>On-Site Fast Track:</strong> Simply present this confirmation email along with your <strong>Business / Corporate ID Card</strong> at the <em>Pre-Registered Visitor Counter</em> at HITEX to collect your official Badge & Lanyard.</li>
+          <li><strong>On-Site Fast Track:</strong> Simply present this confirmation email along with your <strong>Business / Corporate ID Card</strong> at the <em>Pre-Registered Visitor Counter</em> at the venue to collect your official Badge & Lanyard.</li>
         </ul>
       </div>
 
@@ -361,11 +357,11 @@ export async function sendUserConfirmationEmail(payload: LeadPayload): Promise<{
       </div>
     `;
   } else if (isExhibitor) {
-    subject = `Thank You for Your Interest in Exhibiting at IPVS 2026 | HITEX Hyderabad`;
+    subject = `Thank You for Your Interest in Exhibiting at IPVS 2027 | Between Nov / Dec 2027`;
     contentHtml = `
       <p style="font-size: 16px; margin: 0 0 16px 0; color: #0f172a;">Dear <strong>${firstName}</strong>,</p>
       <p style="font-size: 14px; line-height: 1.6; margin: 0 0 20px 0; color: #334155;">
-        Thank you for your interest in exhibiting at <strong>IPVS 2026 (Industrial Pumps, Valves & Process Systems Exhibition)</strong>! We are excited to have the opportunity to support your participation in what promises to be a dynamic and influential industrial event.
+        Thank you for your interest in exhibiting at <strong>IPVS 2027 (Industrial Pumps, Valves & Process Systems Exhibition)</strong>! We are excited to have the opportunity to support your participation in what promises to be a dynamic and influential industrial event.
       </p>
 
       <table width="100%" cellpadding="12" cellspacing="0" style="background: #f8fafc; border-radius: 8px; border: 1px solid #e2e8f0; margin-bottom: 24px; font-size: 14px; border-collapse: collapse;">
@@ -376,13 +372,13 @@ export async function sendUserConfirmationEmail(payload: LeadPayload): Promise<{
         </tr>
         <tr style="border-bottom: 1px solid #e2e8f0;">
           <td width="30%" style="color: #64748b; font-weight: bold;">Dates:</td>
-          <td style="color: #0f172a; font-weight: bold;">December 03 – 04, 2026</td>
+          <td style="color: #0f172a; font-weight: bold;">Between Nov / Dec 2027</td>
         </tr>
         <tr style="border-bottom: 1px solid #e2e8f0;">
           <td style="color: #64748b; font-weight: bold;">Venue:</td>
           <td style="color: #0f172a;">
-            <strong>HITEX Exhibition Center</strong><br>
-            Izzat Nagar, Kothaguda, Hyderabad, Telangana – 500084, India
+            <strong>Venue To Be Announced</strong><br>
+            2027 City &amp; Exhibition Centre Launching Soon
           </td>
         </tr>
         <tr style="border-bottom: 1px solid #e2e8f0;">
@@ -396,10 +392,10 @@ export async function sendUserConfirmationEmail(payload: LeadPayload): Promise<{
       </table>
 
       <div style="background: #f8fafc; border-left: 4px solid #0D327B; padding: 16px 20px; border-radius: 6px; margin-bottom: 24px;">
-        <h4 style="margin: 0 0 10px 0; color: #0D327B; font-size: 14px; text-transform: uppercase;">Exhibitor Benefits at IPVS 2026:</h4>
+        <h4 style="margin: 0 0 10px 0; color: #0D327B; font-size: 14px; text-transform: uppercase;">Exhibitor Benefits at IPVS 2027:</h4>
         <p style="margin: 0 0 10px 0; font-size: 13px; color: #475569;">As an exhibitor, you will have the chance to:</p>
         <ul style="margin: 0; padding-left: 20px; color: #334155; font-size: 13px; line-height: 1.6;">
-          <li><strong>Connect and Network:</strong> Meet over 7,000+ pre-qualified plant heads, EPC contractors, and industrial buyers.</li>
+          <li><strong>Connect and Network:</strong> Meet over 10,000+ pre-qualified plant heads, EPC contractors, and industrial buyers.</li>
           <li><strong>Increase Brand Visibility:</strong> Position your company before high-priority sectors (Ethanol & Biofuels, Water Treatment & ZLD, Chemicals, Pharmaceuticals, Power & Steel).</li>
           <li><strong>Generate Leads and Sales:</strong> Secure high-ticket annual supply contracts and direct procurement orders.</li>
           <li><strong>Drive Business Growth:</strong> Showcase functional pumps, valves, and automation systems live to decision-makers.</li>
@@ -410,7 +406,7 @@ export async function sendUserConfirmationEmail(payload: LeadPayload): Promise<{
       <div style="background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 8px; padding: 16px; margin-bottom: 24px;">
         <h4 style="margin: 0 0 8px 0; color: #1E65FF; font-size: 14px;">Next Steps:</h4>
         <p style="margin: 0 0 8px 0; font-size: 13px; color: #1e3a8a; line-height: 1.5;">
-          Please let us know if you would like further information on specific packages or if you would like to discuss your exhibit plans. Our Senior Exhibition Account Manager will contact you shortly with the latest <strong>HITEX Floor Plan Layout</strong> and commercial stall packages. We would be happy to arrange a call to go over any questions you may have.
+          Please let us know if you would like further information on specific packages or if you would like to discuss your exhibit plans. Our Senior Exhibition Account Manager will contact you shortly with the latest <strong>2027 Floor Plan Layout</strong> and commercial stall packages. We would be happy to arrange a call to go over any questions you may have.
         </p>
         <p style="margin: 0; font-size: 12px; color: #1e40af;">
           Direct Contact: Call <strong>+91 22 2410 2801</strong> or Email <strong>info@orbitexhibitions.com</strong>.
@@ -418,26 +414,26 @@ export async function sendUserConfirmationEmail(payload: LeadPayload): Promise<{
       </div>
     `;
   } else if (isSponsorship) {
-    subject = `Thank You for Your Sponsorship Inquiry — IPVS 2026 | HITEX Hyderabad`;
+    subject = `Thank You for Your Sponsorship Inquiry — IPVS 2027 | Between Nov / Dec 2027`;
     contentHtml = `
       <p style="font-size: 16px; margin: 0 0 16px 0; color: #0f172a;">Dear <strong>${firstName}</strong>,</p>
       <p style="font-size: 14px; line-height: 1.6; margin: 0 0 20px 0; color: #334155;">
-        Thank you for your interest in partnering with <strong>IPVS 2026</strong> as a Corporate Sponsor (${sponsorshipTier}).
+        Thank you for your interest in partnering with <strong>IPVS 2027</strong> as a Corporate Sponsor (${sponsorshipTier}).
       </p>
       <div style="background: #f8fafc; border-left: 4px solid #7C3AED; padding: 14px 18px; border-radius: 6px; margin-bottom: 20px;">
         <h4 style="margin: 0 0 6px 0; color: #7C3AED; font-size: 14px;">Event Details</h4>
         <p style="margin: 0; font-size: 13px; color: #334155;">
-          Dates: December 3–4, 2026 | HITEX Exhibition Center, Hyderabad, India<br>
-          Our Director of Strategic Partnerships will review your inquiry and share the comprehensive IPVS 2026 Sponsorship & Branding Deliverables Deck shortly.
+          Dates: Between Nov / Dec 2027 | Venue To Be Announced<br>
+          Our Director of Strategic Partnerships will review your inquiry and share the comprehensive IPVS 2027 Sponsorship & Branding Deliverables Deck shortly.
         </p>
       </div>
     `;
   } else {
-    subject = `We Have Received Your Message — IPVS 2026 Event Desk`;
+    subject = `We Have Received Your Message — IPVS 2027 Event Desk`;
     contentHtml = `
       <p style="font-size: 16px; margin: 0 0 16px 0; color: #0f172a;">Dear <strong>${firstName}</strong>,</p>
       <p style="font-size: 14px; line-height: 1.6; margin: 0 0 20px 0; color: #334155;">
-        Thank you for contacting the <strong>IPVS 2026 Event Desk</strong>. We have received your inquiry.
+        Thank you for contacting the <strong>IPVS 2027 Event Desk</strong>. We have received your inquiry.
       </p>
       <p style="font-size: 13px; color: #475569; line-height: 1.5;">
         Our support team will review your message and respond to <strong>${email}</strong> within one business day.
@@ -454,9 +450,9 @@ export async function sendUserConfirmationEmail(payload: LeadPayload): Promise<{
         <tr>
           <td style="background: linear-gradient(135deg, #0D327B 0%, #1E65FF 100%); padding: 26px 24px; text-align: center; color: #ffffff;">
             <div style="font-size: 11px; font-weight: bold; letter-spacing: 2px; text-transform: uppercase; color: #67e8f9; margin-bottom: 6px;">Official Confirmation</div>
-            <h1 style="margin: 0; font-size: 24px; font-weight: 800; letter-spacing: 0.5px; color: #ffffff;">IPVS 2026</h1>
+            <h1 style="margin: 0; font-size: 24px; font-weight: 800; letter-spacing: 0.5px; color: #ffffff;">IPVS 2027</h1>
             <p style="margin: 6px 0 0 0; font-size: 13px; opacity: 0.9; color: #e2e8f0;">Industrial Pumps, Valves & Systems Exhibition</p>
-            <p style="margin: 4px 0 0 0; font-size: 11px; color: #cbd5e1;">December 03–04, 2026 | HITEX Exhibition Center, Hyderabad</p>
+            <p style="margin: 4px 0 0 0; font-size: 11px; color: #cbd5e1;">Between Nov / Dec 2027 | Venue To Be Announced</p>
           </td>
         </tr>
         <tr>
@@ -466,7 +462,7 @@ export async function sendUserConfirmationEmail(payload: LeadPayload): Promise<{
             <!-- Signoff Footer -->
             <div style="margin-top: 28px; padding-top: 20px; border-top: 1px solid #e2e8f0; font-size: 13px; color: #64748b; line-height: 1.6;">
               <p style="margin: 0 0 4px 0; font-weight: bold; color: #0f172a;">Warm regards,</p>
-              <p style="margin: 0 0 10px 0; font-weight: bold; color: #1E65FF; font-size: 14px;">Team IPVS 2026</p>
+              <p style="margin: 0 0 10px 0; font-weight: bold; color: #1E65FF; font-size: 14px;">Team IPVS 2027</p>
               <p style="margin: 0 0 2px 0;"><strong>Orbit Exhibitions Pvt. Ltd.</strong></p>
               <p style="margin: 0 0 2px 0;">103, Navyug Industrial Estate, Tokershi Jivraj Rd, Sewri, Mumbai, Maharashtra 400015</p>
               <p style="margin: 0 0 2px 0;">Phone: <a href="tel:+912224102801" style="color: #1E65FF; text-decoration: none;">+91 22 2410 2801</a> | Email: <a href="mailto:info@orbitexhibitions.com" style="color: #1E65FF; text-decoration: none;">info@orbitexhibitions.com</a></p>
@@ -476,7 +472,7 @@ export async function sendUserConfirmationEmail(payload: LeadPayload): Promise<{
         </tr>
         <tr>
           <td style="background: #f8fafc; padding: 14px 20px; text-align: center; font-size: 11px; color: #94a3b8; border-top: 1px solid #e2e8f0;">
-            This email was sent to ${email} because you submitted a form on the IPVS 2026 Official Portal (https://ipvs.in).
+            This email was sent to ${email} because you submitted a form on the IPVS 2027 Official Portal (https://ipvs.in).
           </td>
         </tr>
       </table>
@@ -494,7 +490,7 @@ export async function sendUserConfirmationEmail(payload: LeadPayload): Promise<{
     });
 
     const info = await transporter.sendMail({
-      from: `"Team IPVS 2026" <${smtpUser}>`,
+      from: `"Team IPVS 2027" <${smtpUser}>`,
       to: email,
       replyTo: process.env.RECEIVER_EMAIL || 'info@orbitexhibitions.com',
       subject,

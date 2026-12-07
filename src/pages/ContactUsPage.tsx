@@ -61,15 +61,15 @@ export const ContactUsPage: React.FC<ContactUsPageProps> = ({ onOpenModal }) => 
       lastName: 'Subscriber',
       email: newsletterEmail,
       mobile: 'N/A',
-      message: 'Subscribed to IPVS 2026 newsletter updates.'
+      message: 'Subscribed to IPVS 2027 newsletter updates.'
     });
   };
 
   return (
     <div className="min-h-screen bg-white text-slate-800 selection:bg-[#1E65FF] selection:text-white">
       <SEO 
-        title="Contact Us & Exhibition Venue | IPVS 2026 Hyderabad"
-        description="Contact Orbit Exhibitions for stall inquiries, visitor passes, and sponsorship details for IPVS 2026 at HITEX Exhibition Center, Hyderabad."
+        title="Contact Us & Exhibition Venue | IPVS 2027"
+        description="Contact Orbit Exhibitions for stall inquiries, visitor passes, and sponsorship details for IPVS 2027 (Between Nov / Dec 2027)."
         canonical="https://ipvs.in/contact-us"
       />
 
@@ -89,7 +89,7 @@ export const ContactUsPage: React.FC<ContactUsPageProps> = ({ onOpenModal }) => 
             <div className="lg:col-span-7 space-y-4 text-left">
               <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-white/10 text-cyan-300 text-xs font-bold uppercase tracking-wider">
                 <Sparkles className="w-3.5 h-3.5" />
-                <span>IPVS 2026 Support Desk</span>
+                <span>IPVS 2027 Support Desk</span>
               </div>
               <h1 className="text-4xl sm:text-6xl font-extrabold text-white font-heading tracking-tight leading-tight">
                 Contact Us
@@ -131,7 +131,7 @@ export const ContactUsPage: React.FC<ContactUsPageProps> = ({ onOpenModal }) => 
                   Contact Information
                 </h2>
                 <p className="text-xs sm:text-sm text-slate-500 max-w-lg leading-relaxed">
-                  Reach out directly through phone, official email, or visit our central exhibition desk at HITEX Hyderabad and Mumbai headquarters.
+                  Reach out directly through phone, official email, or connect with our Mumbai headquarters for IPVS 2027 (Between Nov / Dec 2027).
                 </p>
               </div>
 
@@ -178,7 +178,7 @@ export const ContactUsPage: React.FC<ContactUsPageProps> = ({ onOpenModal }) => 
                       Venue Location
                     </h4>
                     <p className="text-[11px] text-slate-500 font-medium">
-                      HITEX Exhibition Centre, Hyderabad
+                      Venue To Be Announced (Nov / Dec 2027)
                     </p>
                   </div>
                 </div>
@@ -363,26 +363,24 @@ export const ContactUsPage: React.FC<ContactUsPageProps> = ({ onOpenModal }) => 
               {/* Location Heading & Description */}
               <div className="space-y-2">
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 font-heading">
-                  Venue Location
+                  Exhibition Schedule &amp; Venue
                 </h3>
                 <p className="text-xs sm:text-sm text-slate-500 leading-relaxed">
-                  HITEX Exhibition Centre, Trade Fair Office Building, Izzat Nagar, Hyderabad, Telangana 500084. Situated near HITEC City with world-class logistics and connectivity.
+                  IPVS 2027 will be held <strong>Between Nov / Dec 2027</strong>. The official exhibition centre and city will be announced soon. Reach our Mumbai headquarters for all inquiries.
                 </p>
               </div>
 
-              {/* Interactive Google Map Card matching reference screenshot style */}
-              <div className="rounded-3xl overflow-hidden border border-slate-200 shadow-xl bg-white relative h-72 sm:h-80">
-                <iframe
-                  title="HITEX Exhibition Centre Hyderabad Location Map"
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3805.3262846429294!2d78.37126237588825!3d17.472718999999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb93b952f50ec5%3A0xc3f3458bfb106297!2sHITEX%20Exhibition%20Centre!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
-                  width="100%"
-                  height="100%"
-                  style={{ border: 0 }}
-                  allowFullScreen={false}
-                  loading="lazy"
-                  referrerPolicy="no-referrer-when-downgrade"
-                  className="w-full h-full"
-                ></iframe>
+              {/* Venue TBA & Mumbai HQ Card */}
+              <div className="rounded-3xl overflow-hidden border border-slate-200 shadow-xl bg-gradient-to-br from-[#0A192F] to-[#111183] text-white p-8 flex flex-col justify-center space-y-4 h-72 sm:h-80">
+                <span className="inline-block w-fit px-3.5 py-1 rounded-full bg-white/15 text-cyan-300 text-xs font-bold uppercase tracking-wider">
+                  IPVS 2027 • Venue TBA
+                </span>
+                <h4 className="text-2xl font-extrabold font-heading">
+                  Between Nov / Dec 2027
+                </h4>
+                <p className="text-sm text-slate-200 leading-relaxed">
+                  Our next edition venue is currently being finalized. For stall bookings, sponsorships, and visitor queries, contact Orbit Exhibitions Pvt. Ltd. (Mumbai HQ).
+                </p>
               </div>
 
               {/* Social Media Section with Round Icons */}
@@ -469,7 +467,7 @@ export const ContactUsPage: React.FC<ContactUsPageProps> = ({ onOpenModal }) => 
               {newsletterSubmitted ? (
                 <div className="flex items-center space-x-2 bg-emerald-500/20 text-emerald-300 px-5 py-3 rounded-full border border-emerald-500/40 text-xs font-bold">
                   <CheckCircle2 className="w-4 h-4" />
-                  <span>Thank you for subscribing to IPVS 2026 newsletters!</span>
+                  <span>Thank you for subscribing to IPVS 2027 newsletters!</span>
                 </div>
               ) : (
                 <form onSubmit={handleNewsletterSubmit} className="flex items-center bg-white rounded-full p-1.5 shadow-lg max-w-md w-full">

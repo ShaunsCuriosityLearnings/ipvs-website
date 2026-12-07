@@ -50,7 +50,7 @@ export const SmartPumpsSection: React.FC<SmartPumpsSectionProps> = ({ onOpenModa
         <div className="glass-panel p-8 rounded-3xl border border-purple-500/20 flex flex-col md:flex-row items-center justify-between gap-6">
           <div>
             <h4 className="text-xl font-bold text-white font-heading">
-              Exhibit Next-Gen Smart Pumping Solutions at IPVS 2026
+              Exhibit Next-Gen Smart Pumping Solutions at IPVS 2027
             </h4>
             <p className="text-xs text-slate-300 mt-1 max-w-2xl">
               Meet 10,000+ plant engineers and procurement managers seeking energy-efficient, AI-monitored pumps for water treatment, pharmaceuticals, food processing, and chemicals.

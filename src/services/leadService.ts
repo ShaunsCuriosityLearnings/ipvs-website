@@ -74,7 +74,7 @@ export const submitLead = async (data: LeadSubmissionData): Promise<LeadSubmissi
       ...data,
       utmSource: data.utmSource || storedAttr.utmSource || 'Direct / Organic',
       utmMedium: data.utmMedium || storedAttr.utmMedium || 'website',
-      utmCampaign: data.utmCampaign || storedAttr.utmCampaign || 'ipvs2026',
+      utmCampaign: data.utmCampaign || storedAttr.utmCampaign || 'ipvs2027',
       utmContent: data.utmContent || storedAttr.utmContent || storedAttr.stallNumber || undefined,
       utmTerm: data.utmTerm || storedAttr.utmTerm || undefined,
       invitingExhibitor: data.invitingExhibitor || storedAttr.invitingExhibitor || undefined,

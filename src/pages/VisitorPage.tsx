@@ -82,8 +82,8 @@ export const VisitorPage: React.FC<VisitorPageProps> = ({ onOpenModal }) => {
   return (
     <div className="pt-16 pb-12 bg-[#F8FAFC] text-slate-800 min-h-screen">
       <SEO 
-        title="Visitor Registration & Free Pass | IPVS 2026 Hyderabad"
-        description="Register for your free visitor badge at IPVS 2026. Explore live machinery demos, attend high-level technical conferences, and network with 100+ global manufacturers at HITEX Hyderabad."
+        title="Visitor Registration & Free Pass | IPVS 2027"
+        description="Register for your free visitor badge at IPVS 2027 (Between Nov / Dec 2027). Explore live machinery demos, attend high-level technical conferences, and network with 100+ global manufacturers."
         canonical="https://ipvs.in/visitor"
       />
       
@@ -107,7 +107,7 @@ export const VisitorPage: React.FC<VisitorPageProps> = ({ onOpenModal }) => {
               {/* Creative Pill Badge */}
               <div className="inline-flex items-center space-x-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 text-[#00D2FF] text-xs font-extrabold tracking-widest uppercase backdrop-blur-xl shadow-lg">
                 <span className="w-2 h-2 rounded-full bg-[#00D2FF] animate-pulse"></span>
-                <span>FREE VISITOR REGISTRATION • IPVS 2026</span>
+                <span>FREE VISITOR REGISTRATION • IPVS 2027</span>
               </div>
 
               {/* Main Headline */}
@@ -505,7 +505,7 @@ export const VisitorPage: React.FC<VisitorPageProps> = ({ onOpenModal }) => {
               Exclusive Expo Visitor Perks
             </h2>
             <p className="text-xs sm:text-sm text-slate-600">
-              Complimentary features engineered to maximize your ROI during your visit to HITEX Hyderabad.
+              Complimentary features engineered to maximize your ROI during your visit to IPVS 2027.
             </p>
           </div>
 
@@ -571,7 +571,7 @@ export const VisitorPage: React.FC<VisitorPageProps> = ({ onOpenModal }) => {
                 Visitor Planning & Logistics Guide
               </h2>
               <p className="text-xs sm:text-sm text-slate-600">
-                Plan your travel to HITEX Exhibition Center Hyderabad for December 03 - 04, 2026.
+                Plan your visit for IPVS 2027 — Between Nov / Dec 2027 (Venue To Be Announced).
               </p>
             </div>
 
@@ -600,8 +600,8 @@ export const VisitorPage: React.FC<VisitorPageProps> = ({ onOpenModal }) => {
                 <MapPin className="w-4 h-4" />
                 <span>Venue Address</span>
               </div>
-              <p className="font-extrabold text-slate-900 text-sm">HITEX Exhibition Center</p>
-              <p className="text-slate-500">Izzat Nagar, Hyderabad – 500 084, Telangana, India</p>
+              <p className="font-extrabold text-slate-900 text-sm">Venue To Be Announced</p>
+              <p className="text-slate-500">Between Nov / Dec 2027 • India</p>
             </div>
 
             <div className="p-4 rounded-xl bg-[#F4F7FE] border-0 space-y-1.5">

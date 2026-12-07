@@ -1014,7 +1014,7 @@ export const BlogDetailPage: React.FC<BlogDetailPageProps> = ({ onOpenModal }) =
         {/* Universal Inline Form at bottom */}
         <div className="mt-14">
           <InlineRegistrationForm 
-            title="Subscribe & Stay Updated on IPVS 2026 Blogs"
+            title="Subscribe & Stay Updated on IPVS 2027 Blogs"
             subtitle="Receive technical whitepapers, exhibitor catalogues, and free VIP visitor passes directly in your inbox."
           />
         </div>

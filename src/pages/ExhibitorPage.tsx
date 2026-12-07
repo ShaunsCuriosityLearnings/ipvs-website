@@ -116,8 +116,8 @@ export const ExhibitorPage: React.FC<ExhibitorPageProps> = ({ onOpenModal }) => 
   return (
     <div className="pt-16 pb-12 bg-[#F4F7FE] text-slate-800 min-h-screen">
       <SEO 
-        title="Book Your Stall & Exhibit | IPVS 2026 Hyderabad"
-        description="Exhibit at IPVS 2026. Showcase your pumps, valves, and industrial automation solutions to 5,000+ targeted procurement heads, EPC contractors, and plant engineers."
+        title="Book Your Stall & Exhibit | IPVS 2027"
+        description="Exhibit at IPVS 2027. Showcase your pumps, valves, and industrial automation solutions to 10,000+ targeted procurement heads, EPC contractors, and plant engineers."
         canonical="https://ipvs.in/exhibitor"
       />
       
@@ -352,7 +352,7 @@ export const ExhibitorPage: React.FC<ExhibitorPageProps> = ({ onOpenModal }) => 
 
                 <div className="text-center text-[10px] text-slate-500 pt-0.5 flex items-center justify-center space-x-2">
                   <ShieldCheck className="w-3 h-3 text-emerald-600" />
-                  <span>Orbit Exhibitions Pvt. Ltd. • HITEX Hyderabad</span>
+                  <span>Orbit Exhibitions Pvt. Ltd. • Between Nov / Dec 2027</span>
                 </div>
               </form>
             )}
@@ -363,7 +363,7 @@ export const ExhibitorPage: React.FC<ExhibitorPageProps> = ({ onOpenModal }) => 
             
             <div className="inline-flex items-center space-x-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 text-white text-xs font-bold tracking-widest uppercase">
               <Building2 className="w-4 h-4 text-[#00D2FF]" />
-              <span>IPVS 2026 EXHIBITION PLATFORM</span>
+              <span>IPVS 2027 EXHIBITION PLATFORM</span>
             </div>
 
             <h1 className="text-3xl sm:text-5xl lg:text-6xl font-black font-heading leading-tight tracking-tight">
@@ -432,7 +432,7 @@ export const ExhibitorPage: React.FC<ExhibitorPageProps> = ({ onOpenModal }) => 
               Connect, Showcase & Scale Your Industrial Reach
             </h2>
             <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-              Discover the power of exhibiting at IPVS 2026 — India’s premier exhibition where global technology leaders, OEMs, plant heads, and EPC decision-makers converge.
+              Discover the power of exhibiting at IPVS 2027 — India’s premier exhibition where global technology leaders, OEMs, plant heads, and EPC decision-makers converge.
             </p>
           </div>
 
@@ -523,13 +523,13 @@ export const ExhibitorPage: React.FC<ExhibitorPageProps> = ({ onOpenModal }) => 
                       <span>Flagship B2B Platform</span>
                     </span>
                     <span className="px-2.5 py-1 rounded-full bg-blue-600 text-white text-[10px] font-bold">
-                      HITEX Hyderabad
+                      Venue To Be Announced
                     </span>
                   </div>
 
                   <div className="absolute bottom-3.5 left-4 right-4">
                     <span className="text-[10px] font-bold text-cyan-300 uppercase tracking-wider block mb-0.5">
-                      India's 2026 Milestone Expo
+                      India's 2027 Milestone Expo
                     </span>
                     <p className="text-white font-extrabold text-base sm:text-lg font-heading leading-tight drop-shadow-sm">
                       100+ Leading Exhibitors & Industry Benchmarks
@@ -542,7 +542,7 @@ export const ExhibitorPage: React.FC<ExhibitorPageProps> = ({ onOpenModal }) => 
                     The Premier Industry Benchmark
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Exhibit at India’s flagship industrial technology event of 2026. Establish your brand authority alongside leading global engineering manufacturers and process technology pioneers.
+                    Exhibit at India’s flagship industrial technology event of 2027. Establish your brand authority alongside leading global engineering manufacturers and process technology pioneers.
                   </p>
 
                   <div className="flex flex-wrap gap-1.5 pt-1">
@@ -603,7 +603,7 @@ export const ExhibitorPage: React.FC<ExhibitorPageProps> = ({ onOpenModal }) => 
               EXHIBITOR BENEFITS
             </span>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 font-heading">
-              Why Industry Leaders Choose IPVS 2026
+              Why Industry Leaders Choose IPVS 2027
             </h2>
             <p className="text-xs sm:text-sm text-slate-600 max-w-2xl mx-auto leading-relaxed">
               5 strategic growth advantages engineered specifically for pump, valve, and process automation manufacturers.
@@ -966,7 +966,7 @@ export const ExhibitorPage: React.FC<ExhibitorPageProps> = ({ onOpenModal }) => 
                 Prime Stall Locations Available
               </span>
               <p className="text-xs sm:text-sm font-semibold text-slate-200">
-                Want your brand showcased alongside these esteemed process industry leaders at HITEX Hyderabad?
+                Want your brand showcased alongside these esteemed process industry leaders at IPVS 2027?
               </p>
             </div>
             <button 
@@ -993,7 +993,7 @@ export const ExhibitorPage: React.FC<ExhibitorPageProps> = ({ onOpenModal }) => 
               Technologies Driving Modern Process Industries
             </h2>
             <p className="text-xs sm:text-sm text-slate-600 leading-relaxed max-w-2xl mx-auto">
-              Explore the innovations, equipment and industrial technologies that will be showcased at IPVS 2026 by leading manufacturers, automation companies and engineering solution providers.
+              Explore the innovations, equipment and industrial technologies that will be showcased at IPVS 2027 by leading manufacturers, automation companies and engineering solution providers.
             </p>
           </div>
 
@@ -1231,7 +1231,7 @@ export const ExhibitorPage: React.FC<ExhibitorPageProps> = ({ onOpenModal }) => 
               Frequently Asked Questions
             </h2>
             <p className="text-xs sm:text-sm text-slate-600">
-              Clear answers to stall booking, booth logistics, and exhibitor amenities at IPVS 2026.
+              Clear answers to stall booking, booth logistics, and exhibitor amenities at IPVS 2027.
             </p>
           </div>
 
@@ -1294,7 +1294,7 @@ export const ExhibitorPage: React.FC<ExhibitorPageProps> = ({ onOpenModal }) => 
             <div className="p-4 bg-slate-950 border-b border-slate-800 flex items-center justify-between text-white">
               <h3 className="text-sm font-bold flex items-center">
                 <MapPin className="w-4 h-4 text-[#00D2FF] mr-2" />
-                IPVS 2026 HITEX Floor Plan Layout
+                IPVS 2027 Floor Plan Layout
               </h3>
               <button 
                 onClick={() => setShowFloorPlanModal(false)}

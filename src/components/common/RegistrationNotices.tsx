@@ -26,13 +26,13 @@ export const ExhibitorClosedNotice: React.FC<ExhibitorClosedNoticeProps> = ({
 
       <div className="space-y-1.5">
         <span className="inline-block px-3 py-1 rounded-full bg-amber-50 border border-amber-200 text-amber-800 text-[10px] font-extrabold uppercase tracking-wider">
-          IPVS 2026 &bull; HITEX Hyderabad
+          IPVS 2027 • Between Nov / Dec 2027
         </span>
         <h4 className="text-lg sm:text-xl font-extrabold text-slate-900 font-heading">
           Exhibitor Bookings Closed
         </h4>
         <p className="text-xs sm:text-sm text-slate-600 max-w-md mx-auto leading-relaxed">
-          Stall bookings for <strong>IPVS 2026</strong> are now closed. For urgent exhibitor assistance or future edition inquiries, please contact our organizing team.
+          Stall bookings for <strong>IPVS 2027</strong> are now closed. For urgent exhibitor assistance or future edition inquiries, please contact our organizing team.
         </p>
       </div>
 
@@ -91,7 +91,7 @@ export const VisitorQrPassNotice: React.FC<VisitorQrPassNoticeProps> = ({
         <p className="text-xs sm:text-sm text-slate-600 max-w-md mx-auto leading-relaxed">
           {exhibitorName
             ? `Invited by ${exhibitorName}${exhibitorStall ? ` (${exhibitorStall})` : ''}. Scan the QR code below with your phone camera to complete your complimentary Trade Visitor Pass.`
-            : 'Scan the QR code below with your phone camera to complete your complimentary Trade Visitor Pass for IPVS 2026.'}
+            : 'Scan the QR code below with your phone camera to complete your complimentary Trade Visitor Pass for IPVS 2027.'}
         </p>
       </div>
 
@@ -99,7 +99,7 @@ export const VisitorQrPassNotice: React.FC<VisitorQrPassNoticeProps> = ({
       <div className="mx-auto w-56 h-56 sm:w-64 sm:h-64 p-3 bg-white rounded-2xl border-2 border-slate-200 shadow-md flex items-center justify-center">
         <img
           src="/images/visitor-qr-code.png"
-          alt="Scan QR Code to Register for IPVS 2026"
+          alt="Scan QR Code to Register for IPVS 2027"
           className="w-full h-full object-contain"
         />
       </div>

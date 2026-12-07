@@ -15,8 +15,8 @@ export const SmartValvePage: React.FC<SmartValvePageProps> = ({ onOpenModal }) =
   return (
     <div className="pt-28 pb-20 animate-in fade-in duration-300">
       <SEO 
-        title="Smart Valves & Flow Automation Machinery | IPVS 2026"
-        description="Explore intelligent actuator valves, emergency shutdown systems, cryogenic flow controls, and smart industrial automation solutions at IPVS 2026 Hyderabad."
+        title="Smart Valves & Flow Automation Machinery | IPVS 2027"
+        description="Explore intelligent actuator valves, emergency shutdown systems, cryogenic flow controls, and smart industrial automation solutions at IPVS 2027."
         canonical="https://ipvs.in/smart-valve-automation"
       />
       
@@ -27,7 +27,7 @@ export const SmartValvePage: React.FC<SmartValvePageProps> = ({ onOpenModal }) =
             <span>SPECIALIZED EXHIBITION LANDING PAGE</span>
           </div>
           <h1 className="text-4xl sm:text-6xl font-extrabold text-white tracking-tight font-heading mb-4">
-            Smart Valve <span className="text-gradient-cyan">Automation 2026</span>
+            Smart Valve <span className="text-gradient-cyan">Automation 2027</span>
           </h1>
           <p className="text-slate-300 text-base sm:text-lg max-w-3xl mx-auto leading-relaxed">
             Discover advanced valve automation, electric & pneumatic actuators, digital positioners, IIoT integration, and emergency shutdown systems shaping Industry 4.0.

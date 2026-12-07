@@ -21,7 +21,7 @@ export const PricingSection: React.FC<PricingSectionProps> = ({ onOpenModal }) =
             Participation & Registration
           </h2>
           <p className="text-sm text-slate-600 max-w-xl mx-auto">
-            Select the perfect option for your trade delegation or exhibition booth at IPVS 2026 Hyderabad.
+            Select the perfect option for your trade delegation or exhibition booth at IPVS 2027.
           </p>
         </div>
 

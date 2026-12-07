@@ -22,7 +22,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenModal }) => {
               Never Miss Another Speaker & Event Announcement
             </h3>
             <p className="text-xs text-slate-100">
-              Subscribe to the official IPVS 2026 newsletter for exhibitor updates & visitor passes.
+              Subscribe to the official IPVS 2027 newsletter for exhibitor updates & visitor passes.
             </p>
           </div>
 
@@ -47,7 +47,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenModal }) => {
             <div className="flex items-center space-x-3">
               <img 
                 src={getMediaUrl("/ipvs_logo.jpg")} 
-                alt="IPVS 2026 Logo" 
+                alt="IPVS 2027 Logo" 
                 className="h-12 w-auto object-contain rounded-lg p-1 bg-white/5 border border-white/10 flex-shrink-0" 
               />
               <div className="flex flex-col justify-center">
@@ -60,7 +60,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenModal }) => {
               </div>
             </div>
             <p className="text-slate-400 leading-relaxed pr-4">
-              India's Premier Industrial Pumps, Valves & Process Systems Exhibition at HITEX Exhibition Center, Hyderabad. Focused on Ethanol, Pharma & Water Sectors. Organized by Orbit Exhibitions Pvt. Ltd.
+              India's Premier Industrial Pumps, Valves & Process Systems Exhibition (Between Nov / Dec 2027 • Venue To Be Announced). Focused on Ethanol, Pharma & Water Sectors. Organized by Orbit Exhibitions Pvt. Ltd.
             </p>
             <div className="flex items-center space-x-4 pt-2 text-slate-400">
               <a href="#" className="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center hover:bg-[#1E65FF] hover:text-white transition-colors">FB</a>

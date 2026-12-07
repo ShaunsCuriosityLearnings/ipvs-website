@@ -209,11 +209,11 @@ export const RegistrationModal: React.FC<RegistrationModalProps> = ({
 
               <p className="text-xs text-slate-600 max-w-md mx-auto mt-1 leading-relaxed">
                 {isVisitor ? (
-                  <>Thank you for pre-registering for <strong>IPVS 2026</strong>! We’re excited to have you join India&apos;s premier pumps, valves & process systems gathering. Your official confirmation has been sent to <strong className="text-blue-700">{formData.email}</strong>.</>
+                  <>Thank you for pre-registering for <strong>IPVS 2027</strong>! We’re excited to have you join India&apos;s premier pumps, valves & process systems gathering. Your official confirmation has been sent to <strong className="text-blue-700">{formData.email}</strong>.</>
                 ) : isExhibitor ? (
-                  <>Thank you for your interest in exhibiting at <strong>IPVS 2026</strong>! We look forward to supporting your participation. A booking summary has been sent to <strong className="text-blue-700">{formData.email}</strong>.</>
+                  <>Thank you for your interest in exhibiting at <strong>IPVS 2027</strong>! We look forward to supporting your participation. A booking summary has been sent to <strong className="text-blue-700">{formData.email}</strong>.</>
                 ) : (
-                  <>Thank you for contacting the <strong>IPVS 2026 Organizing Desk</strong>. A copy of your submission has been dispatched to <strong className="text-blue-700">{formData.email}</strong>.</>
+                  <>Thank you for contacting the <strong>IPVS 2027 Organizing Desk</strong>. A copy of your submission has been dispatched to <strong className="text-blue-700">{formData.email}</strong>.</>
                 )}
               </p>
             </div>
@@ -282,7 +282,7 @@ export const RegistrationModal: React.FC<RegistrationModalProps> = ({
               <div className="space-y-1.5 text-slate-700">
                 <div className="flex items-start justify-between gap-2">
                   <span className="text-slate-500 font-medium">Dates:</span>
-                  <span className="font-bold text-slate-900 text-right">December 03 – 04, 2026 (Thu & Fri)</span>
+                  <span className="font-bold text-slate-900 text-right">{EVENT_DETAILS.dates}</span>
                 </div>
                 <div className="flex items-start justify-between gap-2">
                   <span className="text-slate-500 font-medium">Timings:</span>
@@ -291,18 +291,16 @@ export const RegistrationModal: React.FC<RegistrationModalProps> = ({
                 <div className="flex items-start justify-between gap-2">
                   <span className="text-slate-500 font-medium">Venue:</span>
                   <span className="font-semibold text-slate-800 text-right">
-                    HITEX Exhibition Center, Izzat Nagar, Hyderabad, Telangana – 500084
+                    {EVENT_DETAILS.location}
                   </span>
                 </div>
                 <div className="pt-1 flex items-center justify-between">
-                  <span className="text-slate-500 font-medium">Location Map:</span>
+                  <span className="text-slate-500 font-medium">Event Desk:</span>
                   <a 
-                    href="https://maps.google.com/?q=HITEX+Exhibition+Center+Hyderabad" 
-                    target="_blank" 
-                    rel="noopener noreferrer"
+                    href="/contact-us"
                     className="inline-flex items-center gap-1 text-xs font-bold text-[#1E65FF] hover:underline"
                   >
-                    <MapPin className="w-3.5 h-3.5" /> View on Google Maps <ExternalLink className="w-3 h-3" />
+                    <MapPin className="w-3.5 h-3.5" /> Contact Orbit Exhibitions <ExternalLink className="w-3 h-3" />
                   </a>
                 </div>
               </div>
@@ -325,7 +323,7 @@ export const RegistrationModal: React.FC<RegistrationModalProps> = ({
                 </ul>
               ) : isExhibitor ? (
                 <ul className="list-disc list-inside space-y-1 text-[11px] leading-relaxed text-slate-600">
-                  <li>Our Senior Exhibition Account Manager will contact you shortly with the latest <strong>HITEX Floor Plan Layout</strong> and commercial stall package for <strong>{formData.stallSize}</strong>.</li>
+                  <li>Our Senior Exhibition Account Manager will contact you shortly with the latest <strong>Floor Plan Layout</strong> and commercial stall package for <strong>{formData.stallSize}</strong>.</li>
                   <li>Need direct floor plan assistance? Call <strong>+91 22 2410 2801</strong> or email <strong>info@orbitexhibitions.com</strong>.</li>
                 </ul>
               ) : (
@@ -339,17 +337,17 @@ export const RegistrationModal: React.FC<RegistrationModalProps> = ({
             <div className="space-y-2 pt-1">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
                 <a
-                  href={`https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent('IPVS 2026 - Industrial Pumps, Valves & Process Systems Exhibition')}&dates=20261203T043000Z/20261204T123000Z&details=${encodeURIComponent('IPVS 2026 at HITEX Exhibition Center, Hyderabad. Free trade visitor entry for plant engineers, procurement heads, and manufacturers. https://ipvs.in')}&location=${encodeURIComponent('HITEX Exhibition Center, Hyderabad')}`}
+                  href={`https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent('IPVS 2027 - Industrial Pumps, Valves & Process Systems Exhibition')}&details=${encodeURIComponent('IPVS 2027 (Between Nov / Dec 2027). Free trade visitor entry for plant engineers, procurement heads, and manufacturers. https://ipvs.in')}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="py-2.5 px-3 rounded-xl text-xs font-bold bg-white hover:bg-slate-50 text-slate-700 border border-slate-300 flex items-center justify-center gap-2 transition-all shadow-sm"
                 >
                   <Calendar className="w-3.5 h-3.5 text-[#1E65FF]" />
-                  <span>Add to Google Calendar</span>
+                  <span>Save Event Reminder</span>
                 </a>
 
                 <a
-                  href={`https://wa.me/?text=${encodeURIComponent(`Hi! I just registered for IPVS 2026 (Industrial Pumps, Valves & Process Systems Exhibition) at HITEX Hyderabad (Dec 3-4, 2026). Claim your complimentary Trade Visitor Pass here: https://ipvs.in/visitor`)}`}
+                  href={`https://wa.me/?text=${encodeURIComponent(`Hi! I just registered for IPVS 2027 (Industrial Pumps, Valves & Process Systems Exhibition — Between Nov / Dec 2027). Claim your complimentary Trade Visitor Pass here: https://ipvs.in/visitor`)}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="py-2.5 px-3 rounded-xl text-xs font-bold bg-emerald-600 hover:bg-emerald-700 text-white flex items-center justify-center gap-2 transition-all shadow-sm"
@@ -390,7 +388,7 @@ export const RegistrationModal: React.FC<RegistrationModalProps> = ({
                   : isExhibitor 
                     ? 'Select your required stall size and submit your booth inquiry.' 
                     : isSponsorship
-                      ? 'Partner with IPVS 2026 to position your brand before 7,000+ industry decision makers.'
+                      ? 'Partner with IPVS 2027 to position your brand before 10,000+ industry decision makers.'
                       : 'Ask questions regarding stalls, sponsorships, or delegate passes.'}
               </p>
             </div>
@@ -722,7 +720,7 @@ export const RegistrationModal: React.FC<RegistrationModalProps> = ({
 
               <div className="text-center text-[10px] text-slate-500 pt-0.5 flex items-center justify-center space-x-2">
                 <ShieldCheck className="w-3 h-3 text-emerald-600" />
-                <span>Orbit Exhibitions Pvt. Ltd. • HITEX Hyderabad</span>
+                <span>Orbit Exhibitions Pvt. Ltd. • {EVENT_DETAILS.dates}</span>
               </div>
 
             </form>

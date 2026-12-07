@@ -50,7 +50,7 @@ export const SmartValveSection: React.FC<SmartValveSectionProps> = ({ onOpenModa
         <div className="glass-panel p-8 rounded-3xl border border-blue-500/20 flex flex-col md:flex-row items-center justify-between gap-6">
           <div>
             <h4 className="text-xl font-bold text-white font-heading">
-              Showcase Your Smart Valve Technologies at IPVS 2026
+              Showcase Your Smart Valve Technologies at IPVS 2027
             </h4>
             <p className="text-xs text-slate-300 mt-1 max-w-2xl">
               Connect with buyers from Oil & Gas, Chemical Processing, Water Treatment, Power Generation, Pharma, and Green Hydrogen looking to deploy automated valve systems.

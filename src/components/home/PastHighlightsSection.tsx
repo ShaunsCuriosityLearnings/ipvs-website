@@ -24,7 +24,7 @@ export const PastHighlightsSection: React.FC<PastHighlightsSectionProps> = ({ on
       title: "Discover What’s Next in Industrial Technology",
       description: "Experience breakthrough technologies across pumps, valves, automation, instrumentation, IIoT and process engineering, with product launches, demonstrations and next-generation industrial solutions.",
       cta: "Explore Innovation Zone →",
-      image: getMediaUrl("/newcardimages/Discover What's Next in Industrial Technology.jfif"),
+      image: getMediaUrl("/we/ipvs-2026-curated/grundfos-pavilion-crowd.webp"),
       icon: Sparkles,
       iconColor: "text-cyan-500",
       journeyStep: "DISCOVER"
@@ -35,7 +35,7 @@ export const PastHighlightsSection: React.FC<PastHighlightsSectionProps> = ({ on
       title: "Connect With the People Who Drive Industry",
       description: "Meet OEMs, EPC companies, plant owners, procurement leaders, consultants, distributors and technology decision-makers to build partnerships and discover new business opportunities.",
       cta: "Build Business Connections →",
-      image: getMediaUrl("/newcardimages/Connect With the People Who Drive Industry.jfif"),
+      image: getMediaUrl("/we/ipvs-2026-curated/b2b-sitdown-meetings.webp"),
       icon: Users,
       iconColor: "text-emerald-500",
       journeyStep: "CONNECT"
@@ -46,7 +46,7 @@ export const PastHighlightsSection: React.FC<PastHighlightsSectionProps> = ({ on
       title: "See Technology in Action",
       description: "Experience industrial technologies through live demonstrations and real-world applications, helping you understand how pumps, valves, automation and process solutions perform beyond the catalogue.",
       cta: "See Technology in Action →",
-      image: getMediaUrl("/newcardimages/See Technology in Action.jfif"),
+      image: getMediaUrl("/we/ipvs-2026-curated/process-pumps-demo.webp"),
       icon: PlayCircle,
       iconColor: "text-amber-500",
       journeyStep: "EXPERIENCE"
@@ -57,7 +57,7 @@ export const PastHighlightsSection: React.FC<PastHighlightsSectionProps> = ({ on
       title: "Where Industrial Equipment Meets Intelligence",
       description: "Explore AI, Industrial IoT, smart sensors, digital twins, predictive maintenance and connected automation transforming the way modern plants operate.",
       cta: "Explore Smart Technologies →",
-      image: getMediaUrl("/newcardimages/Where Industrial Equipment Meets Intelligence.jfif"),
+      image: getMediaUrl("/we/ipvs-2026-curated/nilon-valves-display.webp"),
       icon: Cpu,
       iconColor: "text-blue-500",
       journeyStep: "DIGITALISE"
@@ -68,7 +68,7 @@ export const PastHighlightsSection: React.FC<PastHighlightsSectionProps> = ({ on
       title: "From Components to Complete Systems",
       description: "Discover integrated solutions across pumping, flow control, instrumentation, process automation, water treatment, process control and industrial engineering for end-to-end plant requirements.",
       cta: "Explore Process Solutions →",
-      image: getMediaUrl("/newcardimages/From Components to Complete Systems.jfif"),
+      image: getMediaUrl("/we/ipvs-2026-curated/alfa-pumps-stall-crowd.webp"),
       icon: Layers,
       iconColor: "text-teal-500",
       journeyStep: "SOLVE"
@@ -79,7 +79,7 @@ export const PastHighlightsSection: React.FC<PastHighlightsSectionProps> = ({ on
       title: "Learn What’s Shaping the Future of Industry",
       description: "Gain practical insights through technical seminars, expert sessions and panel discussions covering Industry 4.0, AI, smart manufacturing, sustainability, digitalisation and process innovation.",
       cta: "Explore Knowledge Sessions →",
-      image: getMediaUrl("/newcardimages/Learn What's Shaping the Future of Industry.jfif"),
+      image: getMediaUrl("/we/ipvs-2026-curated/live-valve-briefing.webp"),
       icon: BookOpen,
       iconColor: "text-purple-500",
       journeyStep: "LEARN"
@@ -138,7 +138,7 @@ export const PastHighlightsSection: React.FC<PastHighlightsSectionProps> = ({ on
               Highlights of the Exhibition
             </h2>
             <p className="text-xs sm:text-sm text-slate-600 max-w-2xl mx-auto">
-              Experience breakthrough innovations and world-class B2B experiences at IPVS 2026.
+              Experience breakthrough innovations and world-class B2B experiences at IPVS 2027.
             </p>
           </div>
 

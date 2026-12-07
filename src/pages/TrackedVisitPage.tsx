@@ -57,7 +57,7 @@ export const TrackedVisitPage: React.FC<TrackedVisitPageProps> = ({ onOpenModal 
     setExhibitor(matched);
 
     const exhibitorTitle = matched ? `${matched.name} | Official Trade Invite` : 'Official Trade Visitor Portal';
-    document.title = `${exhibitorTitle} | IPVS 2026`;
+    document.title = `${exhibitorTitle} | IPVS 2027`;
 
     let metaDesc = document.querySelector("meta[name='description']");
     if (!metaDesc) {
@@ -68,8 +68,8 @@ export const TrackedVisitPage: React.FC<TrackedVisitPageProps> = ({ onOpenModal 
     metaDesc.setAttribute(
       'content',
       matched
-        ? `You have been exclusively invited by ${matched.name} (${matched.stall || matched.booth}) to attend IPVS 2026 at HITEX Hyderabad (03-04 Dec 2026). Claim your complimentary Trade Pass.`
-        : 'Register for your free Trade Visitor Pass to IPVS 2026 at HITEX Hyderabad. Discover 100+ industrial pump & valve manufacturers.'
+        ? `You have been exclusively invited by ${matched.name} (${matched.stall || matched.booth}) to attend IPVS 2027 (Between Nov / Dec 2027). Claim your complimentary Trade Pass.`
+        : 'Register for your free Trade Visitor Pass to IPVS 2027 (Between Nov / Dec 2027). Discover 100+ industrial pump & valve manufacturers.'
     );
   }, [searchParams]);
 
@@ -144,18 +144,18 @@ export const TrackedVisitPage: React.FC<TrackedVisitPageProps> = ({ onOpenModal 
                 </h1>
 
                 <p className="text-xs sm:text-sm md:text-base text-slate-300 truncate hidden sm:block">
-                  {exhibitor.sector} • Welcomes you to IPVS 2026
+                  {exhibitor.sector} • Welcomes you to IPVS 2027
                 </p>
 
                 <div className="flex items-center space-x-2 sm:space-x-4 text-[11px] sm:text-xs md:text-sm text-slate-300 pt-1">
                   <span className="flex items-center space-x-1.5">
                     <Calendar className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-cyan-400 shrink-0" />
-                    <span className="font-semibold">03–04 Dec 2026</span>
+                    <span className="font-semibold">Between Nov / Dec 2027</span>
                   </span>
                   <span className="text-slate-600 hidden sm:inline">•</span>
                   <span className="items-center space-x-1.5 hidden sm:flex">
                     <MapPin className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-cyan-400 shrink-0" />
-                    <span>HITEX Hyderabad</span>
+                    <span>Venue TBA</span>
                   </span>
                 </div>
               </div>
@@ -196,7 +196,7 @@ export const TrackedVisitPage: React.FC<TrackedVisitPageProps> = ({ onOpenModal 
                 </div>
 
                 <div className="text-[10px] sm:text-xs md:text-sm text-slate-300 font-medium hidden sm:block">
-                  <span>Hall 1 & 2 • HITEX Centre</span>
+                  <span>Hall 1 & 2 • Venue TBA</span>
                 </div>
               </div>
 
@@ -210,7 +210,7 @@ export const TrackedVisitPage: React.FC<TrackedVisitPageProps> = ({ onOpenModal 
                   <span>VIP Visitor Portal</span>
                 </span>
                 <h1 className="text-xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold font-heading text-white">
-                  IPVS 2026
+                  IPVS 2027
                 </h1>
                 <p className="text-xs sm:text-sm text-slate-300 hidden sm:block">
                   Industrial Pumps, Valves & Systems Exhibition
@@ -221,7 +221,7 @@ export const TrackedVisitPage: React.FC<TrackedVisitPageProps> = ({ onOpenModal 
                 <div className="w-32 h-20 sm:w-56 sm:h-32 md:w-72 md:h-40 bg-white rounded-2xl sm:rounded-3xl p-3 sm:p-5 shadow-2xl flex items-center justify-center">
                   <img
                     src={getMediaUrl('/ipvs_logo.jpg')}
-                    alt="IPVS 2026"
+                    alt="IPVS 2027"
                     className="max-h-full max-w-full object-contain"
                   />
                 </div>
@@ -232,10 +232,10 @@ export const TrackedVisitPage: React.FC<TrackedVisitPageProps> = ({ onOpenModal 
                   Dates & Venue
                 </span>
                 <div className="inline-block bg-[#1E65FF] text-white px-3 sm:px-6 py-2 sm:py-3 rounded-2xl text-sm sm:text-xl font-extrabold">
-                  03–04 Dec 2026
+                  Between Nov / Dec 2027
                 </div>
                 <span className="text-xs text-slate-300 hidden sm:block">
-                  HITEX Hyderabad
+                  Venue To Be Announced
                 </span>
               </div>
             </div>
@@ -323,7 +323,7 @@ export const TrackedVisitPage: React.FC<TrackedVisitPageProps> = ({ onOpenModal 
           </div>
           <div className="bg-white p-2 sm:p-4 rounded-xl border border-slate-200/80 shadow-xs text-center">
             <span className="text-sm sm:text-2xl font-extrabold text-slate-900 font-heading block">3 Halls</span>
-            <span className="text-[9px] sm:text-xs font-semibold text-slate-600 block leading-tight">HITEX</span>
+            <span className="text-[9px] sm:text-xs font-semibold text-slate-600 block leading-tight">Venue TBA</span>
           </div>
           <div className="bg-white p-2 sm:p-4 rounded-xl border border-slate-200/80 shadow-xs text-center">
             <span className="text-sm sm:text-2xl font-extrabold text-emerald-600 font-heading block">Free</span>

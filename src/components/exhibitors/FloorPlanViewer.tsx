@@ -27,13 +27,13 @@ export const FloorPlanViewer: React.FC<FloorPlanViewerProps> = ({ onOpenModal })
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
           <div>
             <span className="text-xs font-bold text-cyan-400 uppercase tracking-widest px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/20 mb-3 inline-block">
-              HITEX HYDERABAD FLOOR MAP
+              EXHIBITORS FLOOR MAP (2027)
             </span>
             <h2 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight font-heading">
               Interactive <span className="text-gradient-cyan">Exhibition Floor Plan</span>
             </h2>
             <p className="text-slate-400 text-sm mt-2 max-w-2xl">
-              Explore stall layouts across Hall 1 & Hall 2 at HITEX Exhibition Center, Hyderabad for December 03-04, 2026.
+              Explore stall layouts across Hall 1 & Hall 2 for IPVS 2027 (Between Nov / Dec 2027 • Venue To Be Announced).
             </p>
           </div>
 
@@ -87,7 +87,7 @@ export const FloorPlanViewer: React.FC<FloorPlanViewerProps> = ({ onOpenModal })
               <span className="flex items-center"><span className="w-3 h-3 rounded bg-purple-500 mr-2"></span> Bare Space Custom Islands</span>
               <span className="flex items-center"><span className="w-3 h-3 rounded bg-emerald-500 mr-2"></span> Live Machinery Demo Zone</span>
             </div>
-            <span className="text-slate-500">HITEX Hyderabad • Total Area 15,000+ SQM</span>
+            <span className="text-slate-500">Total Area 15,000+ SQM • Venue TBA</span>
           </div>
 
           {/* Grid Layout Diagram */}
@@ -160,7 +160,7 @@ export const FloorPlanViewer: React.FC<FloorPlanViewerProps> = ({ onOpenModal })
             </button>
 
             <h3 className="text-xl font-bold text-white mb-2 font-heading">
-              HITEX Hyderabad Floor Plan - Complete Blueprint
+              IPVS 2027 Floor Plan - Complete Blueprint
             </h3>
             <p className="text-xs text-slate-400 mb-4">
               Detailed architectural diagram showing stall locations, electrical access points, and emergency exits.

@@ -14,8 +14,8 @@ export const SmartPumpPage: React.FC<SmartPumpPageProps> = ({ onOpenModal }) => 
   return (
     <div className="pt-28 pb-20 animate-in fade-in duration-300">
       <SEO 
-        title="Smart IoT Pumps & Industrial Fluid Telemetry | IPVS 2026"
-        description="Discover intelligent IoT pumping systems, AI predictive maintenance, and energy-efficient fluid movement equipment showcased at IPVS 2026 in Hyderabad."
+        title="Smart IoT Pumps & Industrial Fluid Telemetry | IPVS 2027"
+        description="Discover intelligent IoT pumping systems, AI predictive maintenance, and energy-efficient fluid movement equipment showcased at IPVS 2027."
         canonical="https://ipvs.in/smart-iot-pumps"
       />
       

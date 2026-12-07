@@ -96,7 +96,7 @@ export const EventHighlights: React.FC<EventHighlightsProps> = ({ onOpenModal })
             EXHIBITION HIGHLIGHTS
           </span>
           <h2 className="text-3xl sm:text-5xl font-extrabold text-white tracking-tight font-heading">
-            Why IPVS 2026 is the <span className="text-gradient-cyan">Must-Attend Event</span>
+            Why IPVS 2027 is the <span className="text-gradient-cyan">Must-Attend Event</span>
           </h2>
           <p className="text-slate-300 text-sm sm:text-base mt-3">
             Designed to connect equipment manufacturers directly with high-volume buyers, EPC contractors, and technical decision-makers.

@@ -39,7 +39,7 @@ export const BlogsPage: React.FC<BlogsPageProps> = ({ onOpenModal }) => {
   return (
     <div className="pt-24 pb-12 bg-[#F4F7FE] text-slate-800 min-h-screen">
       <SEO 
-        title="Industrial Engineering Blogs & Insights | IPVS 2026"
+        title="Industrial Engineering Blogs & Insights | IPVS 2027"
         description="Explore in-depth technical analysis, industrial pump selection guides, ZLD water recycling, predictive maintenance, and ethanol refinery standards."
         canonical="https://ipvs.in/blogs"
       />
@@ -52,7 +52,7 @@ export const BlogsPage: React.FC<BlogsPageProps> = ({ onOpenModal }) => {
             <span>Official Knowledge Hub & Editorial Series</span>
           </div>
           <h1 className="text-4xl sm:text-6xl font-extrabold font-heading tracking-tight">
-            IPVS 2026 Blog & Industry Insights
+            IPVS 2027 Blog & Industry Insights
           </h1>
           <p className="text-slate-200 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed">
             Thought-leadership articles, smart pump telemetry, Zero Liquid Discharge (ZLD) guides, and procurement strategies for Indian fluid engineering.
@@ -291,7 +291,7 @@ export const BlogsPage: React.FC<BlogsPageProps> = ({ onOpenModal }) => {
 
         {/* Embedded Form (Universal Form Requirement) */}
         <InlineRegistrationForm 
-          title="Subscribe & Stay Updated on IPVS 2026 Blogs"
+          title="Subscribe & Stay Updated on IPVS 2027 Blogs"
           subtitle="Receive the latest exhibitor announcements, technical whitepapers, and free visitor passes directly in your inbox."
         />
 

@@ -23,7 +23,7 @@ export const EsteemedExhibitorsSection: React.FC = () => {
           </h2>
 
           <p className="text-xs sm:text-sm text-slate-600 max-w-2xl mx-auto leading-relaxed">
-            Leading trade participants showcasing smart pumps, valve automation, process equipment, and fluid handling technologies at IPVS 2026.
+            Leading trade participants showcasing smart pumps, valve automation, process equipment, and fluid handling technologies at IPVS 2027.
           </p>
         </div>
 

@@ -32,7 +32,7 @@ export interface IndustrySector {
 }
 
 export const EVENT_DETAILS = {
-  title: "IPVS 2026",
+  title: "IPVS 2027",
   subTitle: "Industrial Pumps, Valves & Process Systems Exhibition",
   focusHeadline: "Ethanol, Pharma & Water Sectors | Pumps, Valves & Automation",
   focusSectors: "Pumps, Valves | Oil & Gas | Pharma | Water | Chemicals | Power | Steel | Food | Cement | EPC | OEM",
@@ -40,11 +40,11 @@ export const EVENT_DETAILS = {
   organizerAddress: "103, Navyug Industrial Estate, Tokershi Jivraj Rd, Sewri, Mumbai, Maharashtra 400015",
   email: "info@orbitexhibitions.com",
   phone: "+91 22 2410 2801",
-  dates: "03 - 04 December 2026",
-  startDateISO: "2026-12-03T10:00:00+05:30",
+  dates: "Between Nov / Dec 2027",
+  startDateISO: "2027-11-15T10:00:00+05:30",
   timings: "10:00 AM - 6:00 PM IST",
-  venue: "HITEX Exhibition Center",
-  location: "Izzat Nagar, Hyderabad – 500 084, Telangana, India",
+  venue: "Venue To Be Announced",
+  location: "2027 Venue & City Launching Soon",
   stats: [
     { label: "Expected Visitors", value: "10,000+ visitors", change: "+25% YoY" },
     { label: "Leading Exhibitors", value: "100+ Exhibitors", change: "Global & Domestic" },
@@ -266,7 +266,7 @@ export const FAQS: FAQItem[] = [
   {
     id: "faq-1",
     question: "What are the exact dates and location of IPVS 2026?",
-    answer: "IPVS 2026 will take place on December 03 - 04, 2026 at the HITEX Exhibition Center, Izzat Nagar, Hyderabad – 500 084, Telangana, India. Timings are 10:00 AM to 6:00 PM daily.",
+    answer: "IPVS 2027 will take place between Nov / Dec 2027 (venue to be announced soon). Timings are 10:00 AM to 6:00 PM daily.",
     category: "Venue & Timings"
   },
   {

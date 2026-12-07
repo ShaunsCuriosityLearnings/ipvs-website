@@ -35,7 +35,7 @@ export const FaqAccordion: React.FC<FaqAccordionProps> = ({ onOpenModal }) => {
             Frequently Asked Questions
           </h2>
           <p className="text-xs sm:text-sm text-slate-600 max-w-2xl mx-auto">
-            Everything you need to know about IPVS 2026 dates, stall registration, visitor passes, and venue guidelines.
+            Everything you need to know about IPVS 2027 dates, stall registration, visitor passes, and venue guidelines.
           </p>
         </div>
 

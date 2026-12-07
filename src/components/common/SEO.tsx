@@ -11,13 +11,13 @@ interface SEOProps {
 }
 
 const DEFAULT_IMAGE = 'https://res.cloudinary.com/lh8mihme/image/upload/f_auto,q_auto/v1789032731/ipvs-website/hero_bg.jpg';
-const SITE_NAME = 'IPVS 2026';
+const SITE_NAME = 'IPVS 2027';
 const BASE_URL = 'https://ipvs.in';
 
 export const SEO: React.FC<SEOProps> = ({
   title,
-  description = "Discover cutting-edge industrial pumps, valves, and process automation systems at IPVS 2026. Connecting 100+ global exhibitors with 5,000+ buyers at HITEX Hyderabad.",
-  keywords = "industrial pumps, valves exhibition, IPVS 2026, HITEX Hyderabad, Orbit Exhibitions, slurry pumps, chemical process valves, ethanol distillery pumps",
+  description = "Discover cutting-edge industrial pumps, valves, and process automation systems at IPVS 2027 (Between Nov / Dec 2027). Connecting 100+ global exhibitors with 10,000+ buyers.",
+  keywords = "industrial pumps, valves exhibition, IPVS 2027, Orbit Exhibitions, slurry pumps, chemical process valves, ethanol distillery pumps",
   canonical,
   image = DEFAULT_IMAGE,
   type = 'website',
@@ -25,7 +25,7 @@ export const SEO: React.FC<SEOProps> = ({
 }) => {
   useEffect(() => {
     // Title
-    const fullTitle = title.includes('IPVS') ? title : `${title} | IPVS 2026`;
+    const fullTitle = title.includes('IPVS') ? title : `${title} | IPVS 2027`;
     document.title = fullTitle;
 
     // Helper to set or update meta tag

@@ -59,7 +59,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenModal }) => {
             </span>
             <span className="flex items-center text-slate-200">
               <MapPin className="w-3.5 h-3.5 mr-1.5 text-blue-400" />
-              {EVENT_DETAILS.venue}, Hyderabad
+              {EVENT_DETAILS.venue}
             </span>
             <span className="text-emerald-400 font-medium flex items-center">
               <CheckCircle2 className="w-3.5 h-3.5 mr-1" />
@@ -86,7 +86,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenModal }) => {
           <Link to="/" onClick={closeMenus} className="flex items-center space-x-2.5 sm:space-x-3 cursor-pointer group">
             <img
               src={getMediaUrl("/ipvs_logo.jpg")}
-              alt="IPVS 2026 Logo"
+              alt="IPVS 2027 Logo"
               className="h-10 sm:h-12 w-auto object-contain rounded-lg group-hover:scale-105 transition-transform bg-white/5 p-1 border border-white/10 flex-shrink-0"
             />
             <div className="flex flex-col justify-center">

@@ -7,94 +7,49 @@ interface PastExhibitionGalleryProps {
   className?: string;
 }
 
-// 81 past exhibition images from public/we (including latest finalle series, all optimized to lightweight WebP)
+// 34 curated 2026 exhibition images (stalls, visitor crowds, live demos, B2B meetings & inauguration)
 const PAST_GALLERY_IMAGES = [
-  // --- Latest Featured Brand Stalls & Live Action (finalle 1-5) ---
-  { id: 1, src: '/we/finalle (5).webp', title: 'ANDRITZ World-Class Luminous Exhibition Stall', category: 'Exhibition Floor', brand: 'ANDRITZ' },
-  { id: 2, src: '/we/finalle (1).webp', title: 'Grundfos Industrial Pumps & Game Zone Stall', category: 'Exhibition Floor', brand: 'GRUNDFOS' },
-  { id: 3, src: '/we/finalle (3).webp', title: 'Wilo Advanced Multistage Pumps Live Showcase', category: 'Exhibition Floor', brand: 'WILO' },
-  { id: 4, src: '/we/finalle (4).webp', title: 'Sant Valves & Heavy Machinery Live Operational Demonstration', category: 'Live Demos', brand: 'SANT VALVES' },
-  { id: 5, src: '/we/finalle (2).webp', title: 'Wilo VIP Customer Inquiries & Executive Deal Discussions', category: 'B2B Meetings', brand: 'WILO' },
+  // Exhibition Floor & Brand Stalls
+  { id: 1, src: '/we/ipvs-2026-curated/grundfos-pavilion-crowd.webp', title: 'Grundfos Pavilion & Visitor Crowd', category: 'Exhibition Floor', brand: 'GRUNDFOS' },
+  { id: 2, src: '/we/ipvs-2026-curated/alfa-pumps-stall-crowd.webp', title: 'Alfa Pumps Industrial Stall & Visitors', category: 'Exhibition Floor', brand: 'ALFA PUMPS' },
+  { id: 3, src: '/we/ipvs-2026-curated/profa-pumps-stall.webp', title: 'Profa Pumps Busy Exhibition Booth', category: 'Exhibition Floor' },
+  { id: 4, src: '/we/ipvs-2026-curated/rv5e-wilo-aisle-crowd.webp', title: 'Packed Exhibition Aisle at RV5E & Wilo', category: 'Exhibition Floor', brand: 'WILO / RV5E' },
+  { id: 5, src: '/we/ipvs-2026-curated/tvs-green-pumps-stall.webp', title: 'TVS Green Water Pumps Visitor Engagement', category: 'Exhibition Floor', brand: 'LUCAS TVS' },
+  { id: 6, src: '/we/ipvs-2026-curated/fivebro-alpha-showcase.webp', title: 'Fivebro Illuminated Fluid Systems Pavilion', category: 'Exhibition Floor', brand: 'FIVEBRO' },
+  { id: 7, src: '/we/ipvs-2026-curated/day2-floor-crowd.webp', title: 'Bustling Exhibition Floor & Buyer Crowd', category: 'Exhibition Floor' },
+  { id: 8, src: '/we/ipvs-2026-curated/aqua-group-stall.webp', title: 'Aqua Group Stall & Trade Visitors', category: 'Exhibition Floor' },
+  { id: 9, src: '/we/ipvs-2026-curated/day2-packed-aisle.webp', title: 'High Visitor Footfall Across Main Hall', category: 'Exhibition Floor' },
+  { id: 10, src: '/we/ipvs-2026-curated/aquasub-pavilion.webp', title: 'Aquasub Engineering Pavilion & Crowd', category: 'Exhibition Floor' },
+  { id: 11, src: '/we/ipvs-2026-curated/ksb-stall-crowd.webp', title: 'KSB Pumps Pavilion & Buyer Inquiries', category: 'Exhibition Floor' },
 
-  // --- Curated Flagship Expo Moments (webkeep 0-7) ---
-  { id: 6, src: '/we/webkeep.webp', title: 'Exhibition Grand Inauguration Ceremony', category: 'Inauguration' },
-  { id: 7, src: '/we/webkeep1.webp', title: 'Industrial Pumps & Systems Showcase Floor', category: 'Exhibition Floor' },
-  { id: 8, src: '/we/webkeep2.webp', title: 'Smart Valve Machinery & Automation Display', category: 'Exhibition Floor' },
-  { id: 9, src: '/we/webkeep3.webp', title: 'B2B Business Networking & Procurement Session', category: 'B2B Meetings' },
-  { id: 10, src: '/we/webkeep4.webp', title: 'Technical Product Live Operational Demonstration', category: 'Live Demos' },
-  { id: 11, src: '/we/webkeep5.webp', title: 'VIP Dignitary Stall Tour & Inspection', category: 'Inauguration' },
-  { id: 12, src: '/we/webkeep6.webp', title: 'Exhibitor Product Unveiling & Media Launch', category: 'Live Demos' },
-  { id: 13, src: '/we/webkeep7.webp', title: 'High-Level Industry Conference & Technical Summit', category: 'B2B Meetings' },
+  // Live Demos & Machinery
+  { id: 12, src: '/we/ipvs-2026-curated/omval-valves-demo.webp', title: 'Omval Controls Valve & Actuator Showcase', category: 'Live Demos' },
+  { id: 13, src: '/we/ipvs-2026-curated/valve-actuator-buyers.webp', title: 'Engineers Inspecting Valve & Actuator Hardware', category: 'Live Demos' },
+  { id: 14, src: '/we/ipvs-2026-curated/process-pumps-demo.webp', title: 'Heavy Industrial Process Pumps Live Demo', category: 'Live Demos' },
+  { id: 15, src: '/we/ipvs-2026-curated/equipment-inspection.webp', title: 'Technical Delegation Inspecting Machinery', category: 'Live Demos' },
+  { id: 16, src: '/we/ipvs-2026-curated/industrial-valves-lineup.webp', title: 'Precision Industrial Valves Display Lineup', category: 'Live Demos' },
+  { id: 17, src: '/we/ipvs-2026-curated/nilon-valves-display.webp', title: 'Nilon Valves Automated & Cryogenic Display', category: 'Live Demos', brand: 'NILON VALVES' },
+  { id: 18, src: '/we/ipvs-2026-curated/valve-hardware-crowd.webp', title: 'Trade Buyers Examining Control Valves', category: 'Live Demos' },
+  { id: 19, src: '/we/ipvs-2026-curated/live-valve-briefing.webp', title: 'Live Technical Valve Briefing on Floor', category: 'Live Demos' },
 
-  // --- High-Resolution Exhibition Archive (DSC Series) ---
-  { id: 14, src: '/we/DSC01526.webp', title: 'Main Pavilion Opening', category: 'Inauguration' },
-  { id: 15, src: '/we/DSC01536.webp', title: 'Industrial Flow Equipment Stall', category: 'Exhibition Floor' },
-  { id: 16, src: '/we/DSC01538.webp', title: 'Process Flow Equipment Display', category: 'Exhibition Floor' },
-  { id: 17, src: '/we/DSC01567.webp', title: 'Buyer & Vendor Interactions', category: 'B2B Meetings' },
-  { id: 18, src: '/we/DSC01582.webp', title: 'VIP Lamp Lighting Ceremony', category: 'Inauguration' },
-  { id: 19, src: '/we/DSC01596.webp', title: 'Live Pump Demonstration', category: 'Live Demos' },
-  { id: 20, src: '/we/DSC01599.webp', title: 'Delegate Registration Arena', category: 'Exhibition Floor' },
-  { id: 21, src: '/we/DSC01600.webp', title: 'Actuator & Valve Unveiling', category: 'Live Demos' },
-  { id: 22, src: '/we/DSC01621.webp', title: 'Leadership Technical Forum', category: 'B2B Meetings' },
-  { id: 23, src: '/we/DSC01632.webp', title: 'Fluid Control Machinery Stall', category: 'Exhibition Floor' },
-  { id: 24, src: '/we/DSC01645.webp', title: 'Ethanol & Biofuels Pavilion', category: 'Exhibition Floor' },
-  { id: 25, src: '/we/DSC01647.webp', title: 'International Exhibitor Booth', category: 'Exhibition Floor' },
-  { id: 26, src: '/we/DSC01657.webp', title: 'Piping & Fitting Demos', category: 'Live Demos' },
-  { id: 27, src: '/we/DSC01683.webp', title: 'Inaugural Dignitaries Stage', category: 'Inauguration' },
-  { id: 28, src: '/we/DSC01705.webp', title: 'Smart IoT Pumps Display', category: 'Exhibition Floor' },
-  { id: 29, src: '/we/DSC01709.webp', title: 'Industrial Trade Delegation', category: 'Exhibition Floor' },
-  { id: 30, src: '/we/DSC01712.webp', title: 'Chemical Process Valves Setup', category: 'Exhibition Floor' },
-  { id: 31, src: '/we/DSC01730.webp', title: 'Industry Leadership Discussions', category: 'B2B Meetings' },
-  { id: 32, src: '/we/DSC01735.webp', title: 'Exhibitor Excellence Awards', category: 'Inauguration' },
-  { id: 33, src: '/we/DSC01738.webp', title: 'Heavy Duty Process Valves', category: 'Exhibition Floor' },
-  { id: 34, src: '/we/DSC01750.webp', title: 'Live Pump Pressure Testing Rig', category: 'Live Demos' },
-  { id: 35, src: '/we/DSC01758.webp', title: 'Engineering Consultants Meet', category: 'B2B Meetings' },
-  { id: 36, src: '/we/DSC01763.webp', title: 'Pharma Processing Systems Stall', category: 'Exhibition Floor' },
-  { id: 37, src: '/we/DSC01774.webp', title: 'Visitors Exploring Technologies', category: 'Exhibition Floor' },
-  { id: 38, src: '/we/DSC01778.webp', title: 'Piping & Actuator Machinery Display', category: 'Exhibition Floor' },
-  { id: 39, src: '/we/DSC01787.webp', title: 'Distributor & Dealer Conference', category: 'B2B Meetings' },
-  { id: 40, src: '/we/DSC01788.webp', title: 'Smart Control Valve Automation Demo', category: 'Live Demos' },
-  { id: 41, src: '/we/DSC01823.webp', title: 'Official Exhibition Ribbon Cutting', category: 'Inauguration' },
-  { id: 42, src: '/we/DSC01835.webp', title: 'Global Automation Pavilion', category: 'Exhibition Floor' },
-  { id: 43, src: '/we/DSC01844.webp', title: 'High Pressure Water Jet Pumps', category: 'Exhibition Floor' },
-  { id: 44, src: '/we/DSC01850.webp', title: 'CEO & Plant Head Discussions', category: 'B2B Meetings' },
-  { id: 45, src: '/we/DSC01884.webp', title: 'Exhibitor Pavilion Guided Tour', category: 'Exhibition Floor' },
-  { id: 46, src: '/we/DSC01902.webp', title: 'Fluid Handling Solutions Arena', category: 'Exhibition Floor' },
-  { id: 47, src: '/we/DSC01952.webp', title: 'Inaugural Address by Industry Leaders', category: 'Inauguration' },
-  { id: 48, src: '/we/DSC01964.webp', title: 'B2B Procurement Deal Signings', category: 'B2B Meetings' },
-  { id: 49, src: '/we/DSC01967.webp', title: 'Submersible Pumps Exhibition Area', category: 'Exhibition Floor' },
-  { id: 50, src: '/we/DSC01978.webp', title: 'High Temperature Process Valves', category: 'Exhibition Floor' },
-  { id: 51, src: '/we/DSC01982.webp', title: 'Visitor Registration & Entry Arena', category: 'Exhibition Floor' },
-  { id: 52, src: '/we/DSC01984.webp', title: 'Technical Whitepaper & Report Release', category: 'B2B Meetings' },
-  { id: 53, src: '/we/DSC01988.webp', title: 'Networking Lounge Discussions', category: 'B2B Meetings' },
-  { id: 54, src: '/we/DSC02017.webp', title: 'VIP Tour of Innovation Stalls', category: 'Inauguration' },
-  { id: 55, src: '/we/DSC02033.webp', title: 'Solar Powered Pump Demo Unit', category: 'Live Demos' },
-  { id: 56, src: '/we/DSC02034.webp', title: 'Industrial Wastewater Treatment Systems', category: 'Exhibition Floor' },
-  { id: 57, src: '/we/DSC02041.webp', title: 'Plant Engineers Technical Q&A Meet', category: 'B2B Meetings' },
-  { id: 58, src: '/we/DSC02086.webp', title: 'Steel & Energy Valve Solutions', category: 'Exhibition Floor' },
-  { id: 59, src: '/we/DSC02095.webp', title: 'Heavy Process Engineering Stall', category: 'Exhibition Floor' },
-  { id: 60, src: '/we/DSC02164.webp', title: 'International B2B Matchmaking', category: 'B2B Meetings' },
-  { id: 61, src: '/we/DSC02180.webp', title: 'Dynamic Hydraulic Testing Display', category: 'Live Demos' },
-  { id: 62, src: '/we/DSC02185.webp', title: 'Orbit Exhibitions Director Welcome Address', category: 'Inauguration' },
-  { id: 63, src: '/we/DSC02198.webp', title: 'Biofuel & Ethanol Pump Machinery', category: 'Exhibition Floor' },
-  { id: 64, src: '/we/DSC02231.webp', title: 'Custom Gaskets & Seals Showcase', category: 'Exhibition Floor' },
-  { id: 65, src: '/we/DSC02259.webp', title: 'Buyer-Seller Networking Meet', category: 'B2B Meetings' },
-  { id: 66, src: '/we/DSC02261.webp', title: 'Electric Actuator Live Automation Rig', category: 'Live Demos' },
-  { id: 67, src: '/we/DSC02265.webp', title: 'Inaugural Plaque Unveiling Ceremony', category: 'Inauguration' },
-  { id: 68, src: '/we/DSC02281.webp', title: 'High Capacity Chemical Centrifugal Pumps', category: 'Exhibition Floor' },
-  { id: 69, src: '/we/DSC02285.webp', title: 'Process Automation Systems Stall', category: 'Exhibition Floor' },
-  { id: 70, src: '/we/DSC02292.webp', title: 'Stall Catalog & Specs Exchange', category: 'B2B Meetings' },
-  { id: 71, src: '/we/DSC02296.webp', title: 'Pneumatic Valve Automation Demo', category: 'Live Demos' },
-  { id: 72, src: '/we/DSC02305.webp', title: 'VIP Dignitaries Official Photo Session', category: 'Inauguration' },
-  { id: 73, src: '/we/DSC02307.webp', title: 'Heavy Duty Industrial Slurry Pumps', category: 'Exhibition Floor' },
-  { id: 74, src: '/we/DSC02316.webp', title: 'Consultant & EPC Engineering Roundtable', category: 'B2B Meetings' },
-  { id: 75, src: '/we/DSC02345.webp', title: 'Precision Metering Pump Demo', category: 'Live Demos' },
-  { id: 76, src: '/we/DSC02348.webp', title: 'Keynote Speaker Presentation', category: 'Inauguration' },
-  { id: 77, src: '/we/DSC02350.webp', title: 'Cryogenic Valve Display', category: 'Exhibition Floor' },
-  { id: 78, src: '/we/DSC02356.webp', title: 'Water Desalination Pump Systems', category: 'Exhibition Floor' },
-  { id: 79, src: '/we/DSC02384.webp', title: 'Global Exporters B2B Lounge', category: 'B2B Meetings' },
-  { id: 80, src: '/we/DSC02396.webp', title: 'Valves & Actuators Association Stall', category: 'Exhibition Floor' },
-  { id: 81, src: '/we/DSC02398.webp', title: 'Closing Ceremony & Exhibitor Felicitation', category: 'Inauguration' }
+  // B2B Meetings & Networking
+  { id: 20, src: '/we/ipvs-2026-curated/visitor-registration-crowd.webp', title: 'Packed Trade Visitor Registration Arena', category: 'B2B Meetings' },
+  { id: 21, src: '/we/ipvs-2026-curated/falcon-pumps-networking.webp', title: 'Executive Networking at Falcon Pumps', category: 'B2B Meetings', brand: 'FALCON PUMPS' },
+  { id: 22, src: '/we/ipvs-2026-curated/b2b-partnership-handshake.webp', title: 'B2B Partnership & Dealmaking Handshake', category: 'B2B Meetings' },
+  { id: 23, src: '/we/ipvs-2026-curated/lt-valves-discussions.webp', title: 'L&T Valves Technical Buyer Discussions', category: 'B2B Meetings', brand: 'L&T VALVES' },
+  { id: 24, src: '/we/ipvs-2026-curated/b2b-sitdown-meetings.webp', title: 'One-on-One Procurement Meetings at Booth', category: 'B2B Meetings' },
+  { id: 25, src: '/we/ipvs-2026-curated/buyer-seller-networking.webp', title: 'High-Value Buyer-Seller Consultations', category: 'B2B Meetings' },
+
+  // Inauguration & Appreciation
+  { id: 26, src: '/we/ipvs-2026-curated/ipvs-grand-entrance.webp', title: 'IPVS Grand Exhibition Entrance Gate', category: 'Inauguration' },
+  { id: 27, src: '/we/ipvs-2026-curated/grand-ribbon-cutting.webp', title: 'Official Day 1 Ribbon-Cutting Ceremony', category: 'Inauguration' },
+  { id: 28, src: '/we/ipvs-2026-curated/ceremonial-lamp-lighting.webp', title: 'Ceremonial Lamp Lighting by Industry Leaders', category: 'Inauguration' },
+  { id: 29, src: '/we/ipvs-2026-curated/inauguration-leadership-team.webp', title: 'Inauguration Leadership Team on Floor', category: 'Inauguration' },
+  { id: 30, src: '/we/ipvs-2026-curated/grundfos-appreciation.webp', title: 'Grundfos Exhibitor Recognition & Memento', category: 'Inauguration', brand: 'GRUNDFOS' },
+  { id: 31, src: '/we/ipvs-2026-curated/lt-valves-appreciation.webp', title: 'L&T Valves Exhibitor Recognition', category: 'Inauguration', brand: 'L&T VALVES' },
+  { id: 32, src: '/we/ipvs-2026-curated/fivebro-appreciation.webp', title: 'Fivebro Water Services Exhibitor Recognition', category: 'Inauguration', brand: 'FIVEBRO' },
+  { id: 33, src: '/we/ipvs-2026-curated/arrow-technocast-appreciation.webp', title: 'Arrow Technocast Exhibitor Recognition', category: 'Inauguration', brand: 'ARROW TECHNOCAST' },
+  { id: 34, src: '/we/ipvs-2026-curated/bell-o-seal-appreciation.webp', title: 'Bell-O-Seal Valves Exhibitor Recognition', category: 'Inauguration', brand: 'BELL-O-SEAL' }
 ].map(img => ({
   ...img,
   src: getMediaUrl(img.src)
@@ -157,7 +112,7 @@ export const PastExhibitionGallery: React.FC<PastExhibitionGalleryProps> = ({
                     Experience genuine photographs from IPVS editions featuring global leaders including <strong>ANDRITZ, Grundfos, Wilo, Sant Valves</strong>, and 100+ industrial exhibitors alongside 7,000+ trade buyers.
                   </p>
                   <p>
-                    From high-volume pump test rigs and smart control valves to high-level B2B networking and dignitaries' addresses at HITEX Hyderabad.
+                    From high-volume pump test rigs and smart control valves to high-level B2B networking and dignitaries' addresses at IPVS 2026.
                   </p>
                 </div>
               </div>
@@ -450,7 +405,7 @@ export const PastExhibitionGallery: React.FC<PastExhibitionGalleryProps> = ({
 
             {/* Modal Footer Strip */}
             <div className="p-4 border-t border-slate-100 bg-slate-50 flex items-center justify-between text-xs text-slate-500">
-              <span>High-resolution photographs from IPVS past exhibitions at HITEX Hyderabad.</span>
+              <span>High-resolution photographs from the IPVS 2026 exhibition.</span>
               <button
                 onClick={() => setIsModalOpen(false)}
                 className="px-4 py-2 rounded-xl bg-slate-200 hover:bg-slate-300 text-slate-800 font-bold transition-colors"

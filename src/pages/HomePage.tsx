@@ -20,8 +20,8 @@ export const HomePage: React.FC<HomePageProps> = ({ onOpenModal, onNavigateToSec
   return (
     <div className="animate-in fade-in duration-300 bg-[#F4F7FE]">
       <SEO 
-        title="IPVS 2026 | India's Premier Industrial Pumps, Valves & Process Systems Exhibition"
-        description="Connect with 100+ global exhibitors and 5,000+ trade buyers across Ethanol, Pharma, Water Treatment, and Heavy Process industries at HITEX Hyderabad (Dec 03-04, 2026)."
+        title="IPVS 2027 | India's Premier Industrial Pumps, Valves & Process Systems Exhibition"
+        description="Connect with 100+ global exhibitors and 10,000+ trade buyers across Ethanol, Pharma, Water Treatment, and Heavy Process industries (Between Nov / Dec 2027 • Venue TBA)."
         canonical="https://ipvs.in/"
       />
       
@@ -55,8 +55,8 @@ export const HomePage: React.FC<HomePageProps> = ({ onOpenModal, onNavigateToSec
       {/* Universal Embedded Form (Form on Every Page requirement) */}
       <div className="max-w-[98%] 2xl:max-w-[1600px] mx-auto px-2 sm:px-4 lg:px-6 pb-6 sm:pb-8">
         <InlineRegistrationForm 
-          title="Reserve Your Space at IPVS 2026"
-          subtitle="Pre-register for your free visitor pass or inquire about exhibitor booth options at HITEX Hyderabad."
+          title="Reserve Your Space at IPVS 2027"
+          subtitle="Pre-register for your free visitor pass or inquire about exhibitor booth options for IPVS 2027 (Between Nov / Dec 2027)."
         />
       </div>
 

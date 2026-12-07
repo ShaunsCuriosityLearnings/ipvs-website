@@ -1,12 +1,9 @@
-import React, { useState, useRef } from 'react';
+import React from 'react';
 import {
   Play,
   ArrowRight,
   Award,
   CheckCircle2,
-  Volume2,
-  VolumeX,
-  Maximize2,
   Sparkles
 } from 'lucide-react';
 import { getMediaUrl } from '../../utils/media';
@@ -17,20 +14,18 @@ interface HeroProps {
 }
 
 export const Hero: React.FC<HeroProps> = ({ onOpenModal }) => {
-  const [isVideoOpen, setIsVideoOpen] = useState(false);
-  const [isMuted, setIsMuted] = useState(true);
-  const videoRef = useRef<HTMLVideoElement>(null);
-
-  const toggleSound = (e: React.MouseEvent) => {
-    e.stopPropagation();
-    if (videoRef.current) {
-      videoRef.current.muted = !videoRef.current.muted;
-      setIsMuted(videoRef.current.muted);
-    } else {
-      setIsMuted(!isMuted);
-    }
-  };
-  const reelLocalUrl = "/ipvs-reel.mp4";
+  const heroVideos = [
+    {
+      id: 'oW1sFkkwmSU',
+      title: 'IPVS Exhibition Highlights — Official Showcase',
+      embedUrl: 'https://www.youtube.com/embed/oW1sFkkwmSU?rel=0',
+    },
+    {
+      id: 'Ms4D5MgfzeQ',
+      title: 'IPVS Floor Action & Exhibitor Experience',
+      embedUrl: 'https://www.youtube.com/embed/Ms4D5MgfzeQ?rel=0',
+    },
+  ];
 
   return (
     <section id="hero" className="relative bg-gradient-to-br from-[#111183] via-[#0f4f9e] to-[#0e89d0] text-white pt-36 sm:pt-40 lg:pt-44 pb-32 sm:pb-36 lg:pb-40 overflow-hidden">
@@ -48,9 +43,9 @@ export const Hero: React.FC<HeroProps> = ({ onOpenModal }) => {
             {/* Subhead Tag */}
             <div className="inline-flex items-center space-x-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 text-[#38BDF8] text-xs font-bold tracking-wider uppercase backdrop-blur-md">
               <Award className="w-3.5 h-3.5 text-[#38BDF8]" />
-              <span>Business Expo 2026</span>
+              <span>IPVS 2027</span>
               <span className="text-white/40">|</span>
-              <span className="text-white">December 03-04, 2026</span>
+              <span className="text-white">Between Nov / Dec 2027</span>
             </div>
 
             {/* Main Headline */}
@@ -75,7 +70,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenModal }) => {
               </div>
               <div className="flex items-center space-x-2">
                 <CheckCircle2 className="w-4 h-4 text-[#38BDF8]" />
-                <span>HITEX Exhibition Center, Hyderabad</span>
+                <span>Venue To Be Announced</span>
               </div>
               <div className="flex items-center space-x-2">
                 <CheckCircle2 className="w-4 h-4 text-[#38BDF8]" />
@@ -113,112 +108,54 @@ export const Hero: React.FC<HeroProps> = ({ onOpenModal }) => {
 
           </div>
 
-          {/* Right Column - IPVS Official Main Logo + Autoplay Vertical Reel */}
+          {/* Right Column - IPVS Official Main Logo + 2 Official Event Videos */}
           <div className="lg:col-span-5 relative flex flex-col items-center lg:items-end">
 
             {/* IPVS Main Logo Card */}
-            <div className="flex justify-center lg:justify-end mb-4 lg:mb-5 w-full max-w-[310px] sm:max-w-[340px]">
-              <div className="bg-white p-2.5 sm:p-3 rounded-2xl sm:rounded-3xl shadow-2xl border-2 border-white/30 hover:scale-105 transition-all duration-300 w-full flex items-center justify-between space-x-3 group">
+            <div className="flex justify-center lg:justify-end mb-4 w-full max-w-[440px]">
+              <div className="bg-white p-2.5 sm:p-3 rounded-2xl shadow-2xl border-2 border-white/30 hover:scale-[1.02] transition-all duration-300 w-full flex items-center justify-between space-x-3 group">
                 <img
                   src={getMediaUrl("/ipvs_logo.jpg")}
-                  alt="IPVS 2026 Main Exhibition Official Logo"
-                  className="h-14 sm:h-16 w-auto object-contain rounded-lg"
+                  alt="IPVS 2027 Main Exhibition Official Logo"
+                  className="h-12 sm:h-14 w-auto object-contain rounded-lg"
                 />
                 <div className="text-left pr-2">
                   <span className="block text-[10px] font-extrabold uppercase tracking-widest text-[#0e89d0]">Official Exhibition</span>
-                  <h4 className="text-sm font-black text-slate-900 font-heading leading-tight">IPVS 2026</h4>
-                  <p className="text-[11px] text-slate-500 font-medium">HITEX Hyderabad • Dec 03-04</p>
+                  <h4 className="text-sm font-black text-slate-900 font-heading leading-tight">IPVS 2027</h4>
+                  <p className="text-[11px] text-slate-500 font-medium">Between Nov / Dec 2027 • Venue TBA</p>
                 </div>
               </div>
             </div>
 
-            {/* Vertical Reel Video Device Frame */}
-            <div className="relative w-full max-w-[280px] sm:max-w-[310px] lg:max-w-[330px]">
-              <div
-                onClick={() => setIsVideoOpen(true)}
-                className="relative rounded-[2rem] sm:rounded-[2.5rem] overflow-hidden shadow-[0_20px_50px_rgba(0,0,0,0.5)] border-4 border-white/30 bg-slate-950 aspect-[9/16] group cursor-pointer"
-              >
-                {/* Autoplay Reel Video */}
-                <video
-                  ref={videoRef}
-                  autoPlay
-                  loop
-                  muted={isMuted}
-                  playsInline
-                  preload="auto"
-                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+            {/* Dual YouTube Video Showcase */}
+            <div className="w-full max-w-[440px] space-y-3.5">
+              {heroVideos.map((vid, idx) => (
+                <div
+                  key={vid.id}
+                  className="rounded-2xl overflow-hidden shadow-[0_16px_40px_rgba(0,0,0,0.45)] border-2 border-white/25 bg-slate-950"
                 >
-                  <source src={reelLocalUrl} type="video/mp4" />
-                  <source src="/ipvs reel.mp4" type="video/mp4" />
-                </video>
-
-                {/* Subtle Cinematic Vignette */}
-                <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-transparent to-black/80 pointer-events-none" />
-
-                {/* Top Overlay: Live Reel Tag & Interactive Controls */}
-                <div className="absolute top-3.5 left-3.5 right-3.5 flex items-center justify-between z-10 pointer-events-auto">
-                  <span className="px-3 py-1 rounded-full bg-black/60 backdrop-blur-md text-white text-[10px] font-black tracking-wider uppercase border border-white/20 flex items-center space-x-1.5 shadow-md">
-                    <span className="w-2 h-2 rounded-full bg-red-500 animate-pulse"></span>
-                    <span>IPVS REEL</span>
-                  </span>
-
-                  <div className="flex items-center space-x-2">
-                    {/* Sound Toggle Button */}
-                    <button
-                      type="button"
-                      onClick={toggleSound}
-                      className="w-8 h-8 rounded-full bg-black/60 hover:bg-black/90 backdrop-blur-md text-white flex items-center justify-center border border-white/20 transition-all hover:scale-110 shadow-md"
-                      title={isMuted ? "Tap to Unmute" : "Mute Video"}
-                      aria-label="Toggle sound"
-                    >
-                      {isMuted ? (
-                        <VolumeX className="w-4 h-4 text-white/90" />
-                      ) : (
-                        <Volume2 className="w-4 h-4 text-cyan-400" />
-                      )}
-                    </button>
-
-                    {/* Expand to Fullscreen Modal Button */}
-                    <button
-                      type="button"
-                      onClick={(e) => { e.stopPropagation(); setIsVideoOpen(true); }}
-                      className="w-8 h-8 rounded-full bg-black/60 hover:bg-black/90 backdrop-blur-md text-white flex items-center justify-center border border-white/20 transition-all hover:scale-110 shadow-md"
-                      title="Watch Fullscreen"
-                      aria-label="Expand video"
-                    >
-                      <Maximize2 className="w-3.5 h-3.5 text-white/90" />
-                    </button>
-                  </div>
-                </div>
-
-                {/* Bottom Overlay: Video Title & Action CTA */}
-                <div className="absolute bottom-4 left-4 right-4 text-left z-10 pointer-events-none">
-                  <div className="space-y-1">
-                    <span className="text-[10px] font-bold text-cyan-300 tracking-wider uppercase block drop-shadow-sm flex items-center space-x-1">
-                      <Sparkles className="w-3 h-3" />
-                      <span>Official Event Showcase</span>
+                  <div className="px-3.5 py-2 bg-slate-900/95 border-b border-white/10 flex items-center justify-between">
+                    <span className="inline-flex items-center space-x-1.5 text-[10px] font-black tracking-wider uppercase text-cyan-300">
+                      <Play className="w-3 h-3 fill-cyan-300 text-cyan-300" />
+                      <span>Event Highlight #{idx + 1}</span>
                     </span>
-                    <h4 className="text-sm sm:text-base font-extrabold text-white font-heading leading-tight drop-shadow-md">
-                      Pumps, Valves & Automation 2026
-                    </h4>
-                    <p className="text-[11px] text-slate-200 drop-shadow-sm">
-                      HITEX Hyderabad • Dec 03-04
-                    </p>
+                    <span className="text-[10px] text-slate-300 font-semibold truncate max-w-[200px] flex items-center space-x-1">
+                      <Sparkles className="w-3 h-3 text-cyan-400 shrink-0" />
+                      <span className="truncate">{vid.title}</span>
+                    </span>
+                  </div>
+                  <div className="relative w-full aspect-video bg-black">
+                    <iframe
+                      src={vid.embedUrl}
+                      title={vid.title}
+                      className="absolute inset-0 w-full h-full border-0"
+                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                      allowFullScreen
+                      loading="lazy"
+                    />
                   </div>
                 </div>
-              </div>
-
-              {/* Floating Badge Detail: 100+ Exhibitors */}
-              <div className="absolute -bottom-4 -left-4 sm:-bottom-5 sm:-left-5 bg-white text-slate-900 p-3 sm:p-3.5 rounded-2xl shadow-2xl border border-slate-200 flex items-center space-x-2.5 z-20 hover:scale-105 transition-transform duration-300">
-                <div className="w-10 h-10 rounded-xl bg-[#111183]/10 text-[#111183] flex items-center justify-center font-black text-lg">
-                  100+
-                </div>
-                <div>
-                  <p className="text-xs font-black text-slate-900 uppercase tracking-tight">Exhibitors</p>
-                  <p className="text-[10px] text-slate-500 font-semibold">Global & Indian Brands</p>
-                </div>
-              </div>
-
+              ))}
             </div>
           </div>
 
@@ -237,35 +174,6 @@ export const Hero: React.FC<HeroProps> = ({ onOpenModal }) => {
         </svg>
       </div>
 
-      {/* Fullscreen Reel Video Modal Preview with Sound */}
-      {isVideoOpen && (
-        <div
-          onClick={() => setIsVideoOpen(false)}
-          className="fixed inset-0 z-50 bg-black/90 backdrop-blur-md flex items-center justify-center p-4 animate-in fade-in duration-200"
-        >
-          <div
-            onClick={(e) => e.stopPropagation()}
-            className="relative w-full max-w-[340px] sm:max-w-[380px] aspect-[9/16] max-h-[92vh] bg-slate-950 rounded-3xl overflow-hidden shadow-2xl border-2 border-white/20 flex flex-col justify-center items-center"
-          >
-            <button
-              onClick={() => setIsVideoOpen(false)}
-              className="absolute top-3.5 right-3.5 text-white hover:text-slate-300 text-sm font-bold z-30 bg-black/70 hover:bg-black w-9 h-9 rounded-full flex items-center justify-center transition-all border border-white/20 shadow-lg"
-              aria-label="Close Modal"
-            >
-              ✕
-            </button>
-            <video
-              autoPlay
-              controls
-              playsInline
-              className="w-full h-full object-cover"
-            >
-              <source src={reelLocalUrl} type="video/mp4" />
-              <source src="/ipvs reel.mp4" type="video/mp4" />
-            </video>
-          </div>
-        </div>
-      )}
     </section>
   );
 };

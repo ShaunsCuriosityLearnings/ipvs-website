@@ -22,7 +22,7 @@ export const LatestNewsSection: React.FC = () => {
             Top Blogs & Industry Articles
           </h2>
           <p className="text-xs sm:text-sm text-slate-600 max-w-xl mx-auto">
-            Explore technical articles, exhibitor stories, and visitor guides for the upcoming IPVS 2026 expo.
+            Explore technical articles, exhibitor stories, and visitor guides for the upcoming IPVS 2027 expo.
           </p>
         </div>
 

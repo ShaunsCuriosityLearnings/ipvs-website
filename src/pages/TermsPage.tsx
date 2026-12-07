@@ -10,12 +10,12 @@ export const TermsPage: React.FC = () => {
           <span>TERMS & CONDITIONS</span>
         </div>
         <h1 className="text-3xl font-bold text-white font-heading">Terms and Conditions of Participation</h1>
-        <p className="text-slate-400 text-xs">Official Terms governing Exhibitors & Visitors at IPVS 2026</p>
+        <p className="text-slate-400 text-xs">Official Terms governing Exhibitors & Visitors at IPVS 2027</p>
       </div>
 
       <div className="glass-card p-8 rounded-3xl border border-slate-800 space-y-4">
         <h2 className="text-sm font-bold text-white font-heading">1. Definitions</h2>
-        <p><strong>"Client / Exhibitor"</strong> means any participant, exhibitor, or associate booking stall space. <strong>"Organiser"</strong> means Orbit Exhibitions Pvt Ltd. <strong>"Event"</strong> means IPVS 2026 at HITEX Hyderabad.</p>
+        <p><strong>"Client / Exhibitor"</strong> means any participant, exhibitor, or associate booking stall space. <strong>"Organiser"</strong> means Orbit Exhibitions Pvt Ltd. <strong>"Event"</strong> means IPVS 2027 (Between Nov / Dec 2027).</p>
 
         <h2 className="text-sm font-bold text-white font-heading">2. Stall Participation & Amenities</h2>
         <p><strong>Built-up Shell Scheme Stalls:</strong> Include Octanorm partition walls, fascia name board, carpeting, 1 table, 2 chairs, 1 waste bin, 3 LED spotlights, and one 5-Amp power socket. Additional power, water, or heavy rigging services are charged extra as per the exhibitor manual.</p>
